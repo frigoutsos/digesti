@@ -130,14 +130,30 @@ struct SettingsView: View {
                 
                 // Credits
                 Section("Credits") {
-                    Text("Food list derived from USDA Foundation Foods.")
-                        .font(.subheadline)
-                    
-                    Text("Copyright © \(String(Calendar.current.component(.year, from: Date()))) Daemon Development. All Rights Reserved.")
-                        .font(.subheadline)
-                    
-                    Text("Made with ❤️ in New York.")
-                        .font(.subheadline)
+                    VStack(alignment: .leading, spacing: 16) {
+                        Text("Food list derived from USDA Foundation Foods.")
+                            .font(.subheadline)
+                        
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("Questions or concerns?")
+                                .font(.subheadline.weight(.medium))
+                            
+                            Link(
+                                "daemondevelopment@icloud.com",
+                                destination: URL(string: "mailto:daemondevelopment@icloud.com")!
+                            )
+                            .font(.subheadline)
+                            Text("Include your device model, iOS version, and steps to reproduce the problem. Please do not include personal or health information.")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+                        
+                        Text("Copyright © \(String(Calendar.current.component(.year, from: Date()))) Daemon Development. All Rights Reserved.")
+                            .font(.subheadline)
+                        
+                        Text("Made with ❤️ in New York.")
+                            .font(.subheadline)
+                    }
                 }
                 .listRowSeparator(.hidden)
                 .listSectionSeparator(.hidden)
