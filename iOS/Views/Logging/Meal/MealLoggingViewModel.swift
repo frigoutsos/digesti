@@ -20,6 +20,10 @@ class MealLoggingViewModel {
     // Track if we saved the meal yet
     var didSave = false
 
+    var canSave: Bool {
+        !input.foods.isEmpty
+    }
+
     // Present the uncategorized dataset in a predictable order.
     var sortedFoods: [Food] {
         allFoods.sorted {
@@ -53,10 +57,19 @@ class MealLoggingViewModel {
     
     // Function to save a meal when the user is done selecting foods
     func saveMeal(modelContext: ModelContext) throws {
+        guard canSave else { throw MealLoggingError.noFoodsSelected }
         guard !didSave else { return }
         
         modelContext.insert(builtMeal)
         try modelContext.save()
         didSave = true
+    }
+}
+
+enum MealLoggingError: LocalizedError {
+    case noFoodsSelected
+
+    var errorDescription: String? {
+        "Select at least one food before saving the meal."
     }
 }

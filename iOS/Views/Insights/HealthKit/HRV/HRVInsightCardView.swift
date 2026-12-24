@@ -48,7 +48,7 @@ struct HRVInsightCardView: View {
                 }
                 .chartXAxisLabel("HRV — SDNN (ms)")
                 .chartYAxisLabel("Intensity")
-                .chartYScale(domain: 0...10)
+                .chartYScale(domain: 0...5)
                 .frame(height: 200)
 
                 if let r {

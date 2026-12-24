@@ -9,8 +9,8 @@ import SwiftData
 @Model
 final class Meal {
     // Fields of a meal
-    var date: Date
-    var foods: [Food]
+    var date: Date = Date.now
+    var foods: [Food] = []
     
     // Initialize fields
     init(

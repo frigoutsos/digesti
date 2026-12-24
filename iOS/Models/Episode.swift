@@ -9,14 +9,14 @@ import SwiftData
 @Model
 final class Episode {
     // Fields of an episode
-    var onset: Date
-    var movement: Date
-    var intensity: Int
-    var stress: Int
-    var bloating: Bool
-    var stoolConsistency: Int
-    var stoolUrgency: Int
-    var stoolEffort: Int
+    var onset: Date = Date.now
+    var movement: Date = Date.now
+    var intensity: Int = 3
+    var stress: Int = 3
+    var bloating: Bool = false
+    var stoolConsistency: Int = 4
+    var stoolUrgency: Int = 3
+    var stoolEffort: Int = 3
     
     // Assign data to each field in the initializer
     init(

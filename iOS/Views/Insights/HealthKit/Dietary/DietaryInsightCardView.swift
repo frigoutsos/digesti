@@ -111,7 +111,7 @@ struct DietaryInsightCardView: View {
                 }
                 .chartXAxisLabel("\(selectedMetric.rawValue) (\(unit))")
                 .chartYAxisLabel("Intensity")
-                .chartYScale(domain: 0...10)
+                .chartYScale(domain: 0...5)
                 .frame(height: 200)
 
                 if let r {

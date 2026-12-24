@@ -78,6 +78,10 @@ enum StressSymptom: String, CaseIterable, Identifiable {
 
     var id: Self { self }
 
+    var maximumValue: Double {
+        self == .consistency ? 7 : 5
+    }
+
     func value(for episode: Episode) -> Double {
         switch self {
         case .intensity: return Double(episode.intensity)

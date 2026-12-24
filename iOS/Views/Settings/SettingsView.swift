@@ -16,6 +16,9 @@ struct SettingsView: View {
     // State to keep track if the user wants the Bristol stool reference sheet
     @State private var presentStoolSheet: Bool = false
     
+    // State to keep track if the user is viewing the medical disclaimer
+    @State private var presentDisclaimer: Bool = false
+    
     // Allow the user to click cancel and dismiss the Bristol Stool chart
     @Environment(\.dismiss) private var dismiss
 
@@ -82,6 +85,57 @@ struct SettingsView: View {
                     }
                     .foregroundStyle(.primary)
                 }
+                
+                // Medical Information
+                Section("Medical Information") {
+                    Button() {
+                        presentDisclaimer = true
+                    } label: {
+                        Label("Medical Disclaimer", systemImage: "info.circle")
+                    }
+                    .foregroundStyle(.primary)
+                    .sheet(isPresented: $presentDisclaimer) {
+                        NavigationStack {
+                            VStack {
+                                Text("Digesti is intended for personal health tracking and informational purposes only. It is not a medical device and does not provide medical advice, diagnosis, treatment recommendations, or clinical assessments.")
+                                
+                                Text("The app records, organizes, and presents information provided by users, and, where authorized, compatible data sources from Apple Health. Any patterns, trends, associations, or correlations displayed are based on the available recorded data and are intended solely to support personal awareness and understanding.")
+
+                                 Text("Correlations or patterns identified by the app do not establish causation, confirm food intolerance, identify medical conditions, or predict health outcomes. Results may be incomplete or inaccurate.")
+
+                                Text("The app is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional regarding medical concerns or changes to your health. Never disregard professional medical advice or delay seeking it because of information presented in this app.")
+
+                                Text("Use of Apple Health data is subject to the applicable permissions and Apple's terms and privacy policies.")
+                            }
+                            .navigationBarTitleDisplayMode(.inline)
+                            .toolbar {
+                                ToolbarItem(placement: .topBarTrailing) {
+                                    Button {
+                                        presentDisclaimer = false
+                                    } label: {
+                                        Image(systemName: "xmark")
+                                    }
+                                }
+                            }
+                        }
+                        
+                    }
+                }
+                
+                // Credits
+                Section("Credits") {
+                    Text("Food list derived from USDA Foundation Foods.")
+                        .font(.subheadline)
+                    
+                    Text("Copyright © \(String(Calendar.current.component(.year, from: Date()))) Daemon Development. All Rights Reserved.")
+                        .font(.subheadline)
+                    
+                    Text("Made with ❤️ in New York.")
+                        .font(.subheadline)
+                }
+                .listRowSeparator(.hidden)
+                .listSectionSeparator(.hidden)
+                .listRowBackground(Color.clear)
             }
             .navigationTitle("Settings")
             .alert("Delete All Data?", isPresented: $viewModel.showDeleteConfirmation) {

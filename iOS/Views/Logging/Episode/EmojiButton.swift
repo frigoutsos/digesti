@@ -19,9 +19,7 @@ struct EmojiButton: View {
     var body: some View {
         VStack {
             Button {
-                withAnimation(.smooth(duration: 0.2)) {
-                    value = numberValue
-                }
+                value = numberValue
             } label: {
                 Text(emojiToView)
                     .font(.title)

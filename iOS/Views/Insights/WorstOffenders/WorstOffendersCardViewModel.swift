@@ -31,5 +31,5 @@ class WorstOffendersCardViewModel {
 struct Offender {
     let food: Food
     let value: Double // The average score for this symptom
-    let isRate: Bool // true if value is a 0–1 rate (bloating), false if 1–10
+    let isRate: Bool // true if value is a 0–1 rate (bloating)
 }

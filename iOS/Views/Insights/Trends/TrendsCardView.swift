@@ -48,6 +48,7 @@ struct TrendsCardView: View {
                         icon: "toilet.fill",
                         label: "Consistency",
                         value: avg.stoolConsistency,
+                        scaleMaximum: 7,
                         prevVal: previous?.stoolConsistency
                     )
                     metricRow(
@@ -76,6 +77,7 @@ struct TrendsCardView: View {
         icon: String,
         label: String,
         value: Double,
+        scaleMaximum: Int = 5,
         prevVal: Double?
     ) -> some View {
         HStack(spacing: 8) {
@@ -88,7 +90,7 @@ struct TrendsCardView: View {
 
             Spacer()
 
-            Text(String(format: "%.1f/5", value))
+            Text(String(format: "%.1f/%d", value, scaleMaximum))
                 .foregroundStyle(.secondary)
 
             if let prev = prevVal {

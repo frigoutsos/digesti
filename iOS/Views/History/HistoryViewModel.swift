@@ -15,6 +15,9 @@ class HistoryViewModel {
         
     // Store if we are presenting the user with an episode
     var selectedEpisode: Episode? = nil
+
+    // Store if we are presenting the user with a meal
+    var selectedMeal: Meal? = nil
     
     // Filter episodes based on search text (will not be filtered if search text is empty)
     func filteredEpisodes(from episodes: [Episode]) -> [Episode] {

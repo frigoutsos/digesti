@@ -1,0 +1,7947 @@
+[
+  {
+    "description": "Hummus, commercial",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 118804,
+        "value": 2,
+        "measureUnit": {
+          "id": 1001,
+          "name": "tablespoon",
+          "abbreviation": "tbsp"
+        },
+        "modifier": "",
+        "gramWeight": 33.9,
+        "sequenceNumber": 1,
+        "amount": 2,
+        "minYearAcquired": 2015
+      },
+      {
+        "id": 312701,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Hummus",
+    "highFodmap": true
+  },
+  {
+    "description": "Tomatoes",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 118808,
+        "value": 5,
+        "measureUnit": {
+          "id": 1082,
+          "name": "tomatoes",
+          "abbreviation": "tomatoes"
+        },
+        "modifier": "",
+        "gramWeight": 49.7,
+        "sequenceNumber": 1,
+        "amount": 5,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 118809,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 152,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312817,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Tomatoes",
+    "highFodmap": false
+  },
+  {
+    "description": "Green beans",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 118859,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "drained",
+        "gramWeight": 129,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2015
+      },
+      {
+        "id": 312820,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 130,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Green beans",
+    "highFodmap": false
+  },
+  {
+    "description": "Frankfurter, beef, unheated",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Sausages and Luncheon Meats"
+    },
+    "foodPortions": [
+      {
+        "id": 118987,
+        "value": 1,
+        "measureUnit": {
+          "id": 1043,
+          "name": "piece",
+          "abbreviation": "piece"
+        },
+        "modifier": "",
+        "gramWeight": 48.6,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2015
+      },
+      {
+        "id": 312745,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Beef hot dog",
+    "highFodmap": false
+  },
+  {
+    "description": "Almonds",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.18
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119012,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "whole",
+        "gramWeight": 135,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 312717,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Almonds",
+    "highFodmap": false
+  },
+  {
+    "description": "Kale, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119057,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "pieces of ~1\"",
+        "gramWeight": 20.6,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2015
+      },
+      {
+        "id": 312819,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Kale",
+    "highFodmap": false
+  },
+  {
+    "description": "Eggs",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.36,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.68
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119690,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "sifted",
+        "gramWeight": 85,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2017
+      },
+      {
+        "id": 119691,
+        "value": 1,
+        "measureUnit": {
+          "id": 1001,
+          "name": "tablespoon",
+          "abbreviation": "tbsp"
+        },
+        "modifier": "",
+        "gramWeight": 5,
+        "sequenceNumber": 3,
+        "amount": 1,
+        "minYearAcquired": 2017
+      },
+      {
+        "id": 119689,
+        "value": 1,
+        "measureUnit": {
+          "id": 1038,
+          "name": "oz",
+          "abbreviation": "oz"
+        },
+        "modifier": "",
+        "gramWeight": 28.4,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2017
+      }
+    ],
+    "name": "Eggs",
+    "highFodmap": false
+  },
+  {
+    "description": "Onion rings, breaded, par fried, frozen, prepared, heated in oven",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.7,
+        "fatValue": 8.8,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119129,
+        "value": 1,
+        "measureUnit": {
+          "id": 1043,
+          "name": "piece",
+          "abbreviation": "piece"
+        },
+        "gramWeight": 20.2,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2012
+      },
+      {
+        "id": 312821,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Breaded onion rings",
+    "highFodmap": true
+  },
+  {
+    "description": "Pickles, cucumber, dill or kosher dill",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119202,
+        "value": 1,
+        "measureUnit": {
+          "id": 1077,
+          "name": "spear",
+          "abbreviation": "spear"
+        },
+        "modifier": "",
+        "gramWeight": 40.4,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312815,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Dill pickles",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, parmesan, grated",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119233,
+        "value": 1,
+        "measureUnit": {
+          "id": 1001,
+          "name": "tablespoon",
+          "abbreviation": "tbsp"
+        },
+        "gramWeight": 7.6,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2013
+      },
+      {
+        "id": 312633,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 5,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Parmesan cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Grapefruit juice",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.92
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 119275,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 257,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2015
+      }
+    ],
+    "name": "Grapefruit juice",
+    "highFodmap": true
+  },
+  {
+    "description": "Peaches, yellow, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 119283,
+        "value": 1,
+        "measureUnit": {
+          "id": 1028,
+          "name": "fruit",
+          "abbreviation": "fruit"
+        },
+        "modifier": "small (2-1/2\" dia)",
+        "gramWeight": 147,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 119282,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "slices with skin",
+        "gramWeight": 154,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 119285,
+        "value": 1,
+        "measureUnit": {
+          "id": 1028,
+          "name": "fruit",
+          "abbreviation": "fruit"
+        },
+        "modifier": "large (2-3/4\" dia)",
+        "gramWeight": 173,
+        "sequenceNumber": 4,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 119286,
+        "value": 1,
+        "measureUnit": {
+          "id": 1028,
+          "name": "fruit",
+          "abbreviation": "fruit"
+        },
+        "modifier": "extra large (3\" dia)",
+        "gramWeight": 225,
+        "sequenceNumber": 5,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 119284,
+        "value": 1,
+        "measureUnit": {
+          "id": 1028,
+          "name": "fruit",
+          "abbreviation": "fruit"
+        },
+        "modifier": "medium (2-2/3\" dia)",
+        "gramWeight": 161,
+        "sequenceNumber": 3,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 119287,
+        "value": 1,
+        "measureUnit": {
+          "id": 1049,
+          "name": "serving",
+          "abbreviation": "serving"
+        },
+        "modifier": "NLEA ",
+        "gramWeight": 147,
+        "sequenceNumber": 6,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 312680,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Yellow peaches",
+    "highFodmap": true
+  },
+  {
+    "description": "Sunflower seeds",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119299,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 127,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2015
+      },
+      {
+        "id": 312718,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Sunflower seeds",
+    "highFodmap": false
+  },
+  {
+    "description": "Kale, frozen, cooked, boiled, drained, without salt",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119431,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "cooked",
+        "gramWeight": 118,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2015
+      },
+      {
+        "id": 312818,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Frozen kale",
+    "highFodmap": false
+  },
+  {
+    "description": "Mustard, prepared, yellow",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.34
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Spices and Herbs"
+    },
+    "foodPortions": [
+      {
+        "id": 119501,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "gramWeight": 249,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2003
+      },
+      {
+        "id": 119500,
+        "value": 1,
+        "measureUnit": {
+          "id": 1002,
+          "name": "teaspoon",
+          "abbreviation": "tsp"
+        },
+        "gramWeight": 6,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2003
+      }
+    ],
+    "name": "Yellow mustard",
+    "highFodmap": false
+  },
+  {
+    "description": "Kiwi",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312678,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Kiwi",
+    "highFodmap": false
+  },
+  {
+    "description": "Nectarines, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 119531,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "2-1/3\" dia",
+        "gramWeight": 129,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 119533,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "2-3/4\" dia",
+        "gramWeight": 156,
+        "sequenceNumber": 4,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 119532,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": " 2-1/2\" dia",
+        "gramWeight": 142,
+        "sequenceNumber": 3,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 119534,
+        "value": 1,
+        "measureUnit": {
+          "id": 1049,
+          "name": "serving",
+          "abbreviation": "serving"
+        },
+        "modifier": "NLEA",
+        "gramWeight": 140,
+        "sequenceNumber": 5,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 119530,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": " slices",
+        "gramWeight": 143,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 312679,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Nectarines",
+    "highFodmap": true
+  },
+  {
+    "description": "Cheese, cheddar",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119619,
+        "value": 1,
+        "measureUnit": {
+          "id": 1050,
+          "name": "slice",
+          "abbreviation": "slice"
+        },
+        "gramWeight": 17,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2013
+      },
+      {
+        "id": 119620,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "gramWeight": 105,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2014,
+        "portionDescription": "shredded"
+      },
+      {
+        "id": 312628,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cheddar cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, cottage, lowfat, 2% milkfat",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119652,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "gramWeight": 220,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2013
+      },
+      {
+        "id": 312632,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 55,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cottage cheese",
+    "highFodmap": true
+  },
+  {
+    "description": "Cheese, mozzarella, low moisture, part-skim",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": {},
+    "name": "Mozzarella cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Plain yogurt",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119735,
+        "value": 1,
+        "measureUnit": {
+          "id": 1023,
+          "name": "container",
+          "abbreviation": "container"
+        },
+        "gramWeight": 156,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2012
+      },
+      {
+        "id": 312634,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 170,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Plain yogurt",
+    "highFodmap": true
+  },
+  {
+    "description": "Greek yogurt",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 119737,
+        "value": 1,
+        "measureUnit": {
+          "id": 1023,
+          "name": "container",
+          "abbreviation": "container"
+        },
+        "modifier": "5.3 oz",
+        "gramWeight": 150,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2014
+      },
+      {
+        "id": 312630,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 170,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Greek yogurt",
+    "highFodmap": true
+  },
+  {
+    "description": "Vanilla yogurt",
+    "name": "Vanilla yogurt",
+    "highFodmap": true
+  },
+  {
+    "description": "Strawberry yogurt",
+    "name": "Strawberry yogurt",
+    "highFodmap": true
+  },
+  {
+    "description": "Cooking oil",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Fats and Oils"
+    },
+    "foodPortions": [
+      {
+        "id": 119748,
+        "value": 1,
+        "measureUnit": {
+          "id": 1001,
+          "name": "tablespoon",
+          "abbreviation": "tbsp"
+        },
+        "modifier": "liquid oil",
+        "gramWeight": 11.6,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2014
+      }
+    ],
+    "name": "Cooking oil",
+    "highFodmap": false
+  },
+  {
+    "description": "Chicken",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Poultry Products"
+    },
+    "foodPortions": [
+      {
+        "id": 121309,
+        "value": 1,
+        "measureUnit": {
+          "id": 1026,
+          "name": "drumstick",
+          "abbreviation": "drumstick"
+        },
+        "modifier": "with skin",
+        "gramWeight": 104,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2010
+      },
+      {
+        "id": 121308,
+        "value": 1,
+        "measureUnit": {
+          "id": 1026,
+          "name": "drumstick",
+          "abbreviation": "drumstick"
+        },
+        "modifier": "without skin",
+        "gramWeight": 94.7,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2010
+      },
+      {
+        "id": 312735,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 114,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Chicken",
+    "highFodmap": false
+  },
+  {
+    "description": "Sauce, pasta, spaghetti/marinara, ready-to-serve",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Soups, Sauces, and Gravies"
+    },
+    "foodPortions": {},
+    "name": "Marinara sauce",
+    "highFodmap": false
+  },
+  {
+    "description": "Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Sausages and Luncheon Meats"
+    },
+    "foodPortions": [
+      {
+        "id": 121438,
+        "value": 1,
+        "measureUnit": {
+          "id": 1050,
+          "name": "slice",
+          "abbreviation": "slice"
+        },
+        "modifier": "",
+        "gramWeight": 13.5,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2015
+      },
+      {
+        "id": 312746,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ham",
+    "highFodmap": false
+  },
+  {
+    "description": "Olives, green, Manzanilla, stuffed with pimiento",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 121478,
+        "value": 1,
+        "measureUnit": {
+          "id": 1067,
+          "name": "olive",
+          "abbreviation": "olive"
+        },
+        "modifier": "",
+        "gramWeight": 3.2,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2015
+      },
+      {
+        "id": 312675,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 40,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pimiento-stuffed green olives",
+    "highFodmap": false
+  },
+  {
+    "description": "Cookies, oatmeal, soft, with raisins",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Baked Products"
+    },
+    "foodPortions": [
+      {
+        "id": 121513,
+        "value": 1,
+        "measureUnit": {
+          "id": 1022,
+          "name": "cookie",
+          "abbreviation": "cookie"
+        },
+        "modifier": "",
+        "gramWeight": 27,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312552,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Oatmeal raisin cookie",
+    "highFodmap": false
+  },
+  {
+    "description": "Canned tomatoes",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 121582,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 245,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312816,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 130,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Canned tomatoes",
+    "highFodmap": false
+  },
+  {
+    "description": "Fish, haddock, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 121591,
+        "value": 1,
+        "measureUnit": {
+          "id": 1027,
+          "name": "fillet",
+          "abbreviation": "fillet"
+        },
+        "gramWeight": 176,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2008
+      },
+      {
+        "id": 312646,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 115,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Haddock",
+    "highFodmap": false
+  },
+  {
+    "description": "Fish, pollock, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 121600,
+        "value": 1,
+        "measureUnit": {
+          "id": 1027,
+          "name": "fillet",
+          "abbreviation": "fillet"
+        },
+        "gramWeight": 177,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2008
+      },
+      {
+        "id": 312645,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 115,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pollock",
+    "highFodmap": false
+  },
+  {
+    "description": "Fish, tuna, light, canned in water, drained solids",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 121698,
+        "value": 1,
+        "measureUnit": {
+          "id": 1019,
+          "name": "can",
+          "abbreviation": "can"
+        },
+        "modifier": "total can contents",
+        "gramWeight": 142,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2011
+      },
+      {
+        "id": 121697,
+        "value": 1,
+        "measureUnit": {
+          "id": 1019,
+          "name": "can",
+          "abbreviation": "can"
+        },
+        "modifier": "drained solids",
+        "gramWeight": 107,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2011
+      },
+      {
+        "id": 312644,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Canned tuna",
+    "highFodmap": false
+  },
+  {
+    "description": "Restaurant, Chinese, fried rice, without meat",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Restaurant Foods"
+    },
+    "foodPortions": [
+      {
+        "id": 121786,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "gramWeight": 133,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2013
+      },
+      {
+        "id": 312737,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Meatless fried rice",
+    "highFodmap": false
+  },
+  {
+    "description": "Restaurant, Latino, tamale, pork",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Restaurant Foods"
+    },
+    "foodPortions": [
+      {
+        "id": 121795,
+        "value": 1,
+        "measureUnit": {
+          "id": 1043,
+          "name": "piece",
+          "abbreviation": "piece"
+        },
+        "gramWeight": 142,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2009
+      },
+      {
+        "id": 312739,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pork tamale",
+    "highFodmap": false
+  },
+  {
+    "description": "Restaurant, Latino, pupusas con frijoles (pupusas, bean)",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Restaurant Foods"
+    },
+    "foodPortions": [
+      {
+        "id": 121806,
+        "value": 1,
+        "measureUnit": {
+          "id": 1043,
+          "name": "piece",
+          "abbreviation": "piece"
+        },
+        "gramWeight": 126,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2009
+      },
+      {
+        "id": 312740,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Bean pupusa",
+    "highFodmap": false
+  },
+  {
+    "description": "Beef",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Beef Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187488,
+        "value": 1,
+        "measureUnit": {
+          "id": 1046,
+          "name": "roast",
+          "abbreviation": "roast"
+        },
+        "modifier": "cooked",
+        "gramWeight": 462,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2011
+      },
+      {
+        "id": 312564,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 114,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Beef",
+    "highFodmap": false
+  },
+  {
+    "description": "Burger",
+    "name": "Burger",
+    "highFodmap": true
+  },
+  {
+    "description": "Carrots",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.84
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312824,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Carrots",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, dry white, queso seco",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187494,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "grated",
+        "gramWeight": 97.3,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2009
+      },
+      {
+        "id": 312636,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Queso seco",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, ricotta, whole milk",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187495,
+        "value": 0.2,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 64.6,
+        "sequenceNumber": 1,
+        "amount": 0.2,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 187497,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 258,
+        "sequenceNumber": 3,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 187496,
+        "value": 0.5,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 129,
+        "sequenceNumber": 3,
+        "amount": 0.5,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312627,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 55,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ricotta cheese",
+    "highFodmap": true
+  },
+  {
+    "description": "Cheese, swiss",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187498,
+        "value": 1,
+        "measureUnit": {
+          "id": 1050,
+          "name": "slice",
+          "abbreviation": "slice"
+        },
+        "modifier": "regular",
+        "gramWeight": 21.9,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2013
+      },
+      {
+        "id": 187499,
+        "value": 1,
+        "measureUnit": {
+          "id": 1050,
+          "name": "slice",
+          "abbreviation": "slice"
+        },
+        "modifier": "thin",
+        "gramWeight": 10.9,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2013
+      },
+      {
+        "id": 312631,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Swiss cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Figs, dried, uncooked",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 187501,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "",
+        "gramWeight": 8.4,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187500,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 149,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 312676,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Dried figs",
+    "highFodmap": true
+  },
+  {
+    "description": "Lettuce",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187502,
+        "value": 1,
+        "measureUnit": {
+          "id": 1117,
+          "name": "bunch",
+          "abbreviation": "bunch"
+        },
+        "modifier": "",
+        "gramWeight": 581,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 312823,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Lettuce",
+    "highFodmap": false
+  },
+  {
+    "description": "Melons, cantaloupe, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 187508,
+        "value": 1,
+        "measureUnit": {
+          "id": 1060,
+          "name": "wedge",
+          "abbreviation": "wedge"
+        },
+        "modifier": "medium (1/8 of medium melon)",
+        "gramWeight": 69,
+        "sequenceNumber": 6,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187506,
+        "value": 1,
+        "measureUnit": {
+          "id": 1060,
+          "name": "wedge",
+          "abbreviation": "wedge"
+        },
+        "modifier": "large (1/8 of large melon)",
+        "gramWeight": 102,
+        "sequenceNumber": 4,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187509,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "small (about 4-1/4\" dia)",
+        "gramWeight": 441,
+        "sequenceNumber": 7,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187505,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "large (about 6-1/2\" dia)",
+        "gramWeight": 814,
+        "sequenceNumber": 3,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187503,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "cubes",
+        "gramWeight": 160,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187511,
+        "value": 10,
+        "measureUnit": {
+          "id": 1044,
+          "name": "pieces",
+          "abbreviation": "pieces"
+        },
+        "modifier": "balls",
+        "gramWeight": 138,
+        "sequenceNumber": 9,
+        "amount": 10,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187504,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "diced",
+        "gramWeight": 156,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187507,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "medium (about 5\" dia)",
+        "gramWeight": 552,
+        "sequenceNumber": 5,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187510,
+        "value": 1,
+        "measureUnit": {
+          "id": 1060,
+          "name": "wedge",
+          "abbreviation": "wedge"
+        },
+        "modifier": "small (1/8 of small melon)",
+        "gramWeight": 55,
+        "sequenceNumber": 8,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 312677,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cantaloupe",
+    "highFodmap": false
+  },
+  {
+    "description": "Oranges, raw, navels",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 187512,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "sections no membranes",
+        "gramWeight": 165,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 187513,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": " 2-7/8\" dia",
+        "gramWeight": 140,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 312681,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Navel orange",
+    "highFodmap": false
+  },
+  {
+    "description": "Milk",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187514,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "",
+        "gramWeight": 246,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2018
+      }
+    ],
+    "name": "Milk",
+    "highFodmap": true
+  },
+  {
+    "description": "Chocolate milk",
+    "name": "Chocolate milk",
+    "highFodmap": true
+  },
+  {
+    "description": "Coffee milk",
+    "name": "Coffee milk",
+    "highFodmap": true
+  },
+  {
+    "description": "Pear",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 187515,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "slices",
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 187517,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "medium",
+        "gramWeight": 178,
+        "sequenceNumber": 3,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 187518,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "large",
+        "gramWeight": 230,
+        "sequenceNumber": 4,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 187516,
+        "value": 1,
+        "measureUnit": {
+          "id": 1071,
+          "name": "each",
+          "abbreviation": "each"
+        },
+        "modifier": "small",
+        "gramWeight": 148,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2000
+      },
+      {
+        "id": 312682,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pear",
+    "highFodmap": true
+  },
+  {
+    "description": "Restaurant, Chinese, sweet and sour pork",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Restaurant Foods"
+    },
+    "foodPortions": [
+      {
+        "id": 187519,
+        "value": 1,
+        "measureUnit": {
+          "id": 1069,
+          "name": "order",
+          "abbreviation": "order"
+        },
+        "gramWeight": 611,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2009
+      },
+      {
+        "id": 187520,
+        "value": 3,
+        "measureUnit": {
+          "id": 1044,
+          "name": "pieces",
+          "abbreviation": "pieces"
+        },
+        "gramWeight": 41.8,
+        "sequenceNumber": 2,
+        "amount": 3,
+        "minYearAcquired": 2009
+      },
+      {
+        "id": 312738,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 195,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Sweet and sour pork",
+    "highFodmap": false
+  },
+  {
+    "description": "Salt, table, iodized",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 0
+      }
+    ],
+    "foodCategory": {
+      "description": "Spices and Herbs"
+    },
+    "foodPortions": [
+      {
+        "id": 187521,
+        "value": 1,
+        "measureUnit": {
+          "id": 1002,
+          "name": "teaspoon",
+          "abbreviation": "tsp"
+        },
+        "modifier": "",
+        "gramWeight": 6.1,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2018
+      }
+    ],
+    "name": "Iodized table salt",
+    "highFodmap": false
+  },
+  {
+    "description": "Sauce, salsa, ready-to-serve",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.87,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Soups, Sauces, and Gravies"
+    },
+    "foodPortions": [
+      {
+        "id": 187523,
+        "value": 2,
+        "measureUnit": {
+          "id": 1001,
+          "name": "tablespoon",
+          "abbreviation": "tbsp"
+        },
+        "gramWeight": 35.7,
+        "sequenceNumber": 1,
+        "amount": 2,
+        "minYearAcquired": 2011
+      }
+    ],
+    "name": "Salsa",
+    "highFodmap": false
+  },
+  {
+    "description": "Sausage, breakfast sausage, beef, pre-cooked, unprepared",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Sausages and Luncheon Meats"
+    },
+    "foodPortions": [
+      {
+        "id": 187525,
+        "value": 1,
+        "measureUnit": {
+          "id": 1033,
+          "name": "link",
+          "abbreviation": "link"
+        },
+        "modifier": "",
+        "gramWeight": 18.6,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312743,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 110,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Beef breakfast sausage",
+    "highFodmap": false
+  },
+  {
+    "description": "Sausage, Italian, pork, mild, cooked, pan-fried",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Sausages and Luncheon Meats"
+    },
+    "foodPortions": [
+      {
+        "id": 187526,
+        "value": 1,
+        "measureUnit": {
+          "id": 1033,
+          "name": "link",
+          "abbreviation": "link"
+        },
+        "modifier": "medium",
+        "gramWeight": 86.6,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312741,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Italian pork sausage",
+    "highFodmap": false
+  },
+  {
+    "description": "Sausage, pork, chorizo, link or ground, cooked, pan-fried",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Sausages and Luncheon Meats"
+    },
+    "foodPortions": [
+      {
+        "id": 187528,
+        "value": 1,
+        "measureUnit": {
+          "id": 1033,
+          "name": "link",
+          "abbreviation": "link"
+        },
+        "modifier": "long",
+        "gramWeight": 186,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 187529,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "ground",
+        "gramWeight": 185,
+        "sequenceNumber": 3,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 187527,
+        "value": 1,
+        "measureUnit": {
+          "id": 1033,
+          "name": "link",
+          "abbreviation": "link"
+        },
+        "modifier": "medium",
+        "gramWeight": 80.4,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312742,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Chorizo pork sausage",
+    "highFodmap": false
+  },
+  {
+    "description": "Sausage, turkey, breakfast links, mild, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Sausages and Luncheon Meats"
+    },
+    "foodPortions": [
+      {
+        "id": 187532,
+        "value": 1,
+        "measureUnit": {
+          "id": 1039,
+          "name": "package",
+          "abbreviation": "package"
+        },
+        "modifier": "",
+        "gramWeight": 450,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 187531,
+        "value": 1,
+        "measureUnit": {
+          "id": 1033,
+          "name": "link",
+          "abbreviation": "link"
+        },
+        "modifier": "",
+        "gramWeight": 27.9,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2016
+      },
+      {
+        "id": 312744,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 110,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Turkey sausage",
+    "highFodmap": false
+  },
+  {
+    "description": "Sugars, granulated",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 0,
+        "fatValue": 0,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Sweets"
+    },
+    "foodPortions": [
+      {
+        "id": 187533,
+        "value": 1,
+        "measureUnit": {
+          "id": 1002,
+          "name": "teaspoon",
+          "abbreviation": "tsp"
+        },
+        "gramWeight": 4,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2006
+      },
+      {
+        "id": 187534,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "gramWeight": 188,
+        "sequenceNumber": 2,
+        "amount": 1,
+        "minYearAcquired": 2006
+      },
+      {
+        "id": 312748,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 8,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Granulated sugar",
+    "highFodmap": false
+  },
+  {
+    "description": "Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Poultry Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187535,
+        "value": 1,
+        "measureUnit": {
+          "id": 1010,
+          "name": "paired cooked w",
+          "abbreviation": "ckd pr g"
+        },
+        "modifier": "crumbles",
+        "gramWeight": 155,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2009
+      },
+      {
+        "id": 312736,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 114,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ground turkey",
+    "highFodmap": false
+  },
+  {
+    "description": "Ham, sliced, restaurant",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Pork Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187559,
+        "value": 1,
+        "measureUnit": {
+          "id": 1050,
+          "name": "slice",
+          "abbreviation": "slice"
+        },
+        "modifier": "",
+        "gramWeight": 16.2,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2018
+      },
+      {
+        "id": 312724,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ham, sliced",
+    "highFodmap": false
+  },
+  {
+    "description": "Dried beans",
+    "nutrientConversionFactors": [],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [],
+    "name": "Dried beans",
+    "highFodmap": true
+  },
+  {
+    "description": "Broccoli, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 187633,
+        "value": 1,
+        "measureUnit": {
+          "id": 1000,
+          "name": "cup",
+          "abbreviation": "cup"
+        },
+        "modifier": "chopped",
+        "gramWeight": 76,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2001
+      },
+      {
+        "id": 312822,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Broccoli",
+    "highFodmap": false
+  },
+  {
+    "description": "Ketchup, restaurant",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Ketchup",
+    "highFodmap": false
+  },
+  {
+    "description": "Pork, cured, bacon, cooked, restaurant",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Pork Products"
+    },
+    "foodPortions": {},
+    "name": "Bacon",
+    "highFodmap": false
+  },
+  {
+    "description": "Butter",
+    "nutrientConversionFactors": [],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [],
+    "name": "Butter",
+    "highFodmap": false
+  },
+  {
+    "description": "Wheat flour",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.05,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.12
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312605,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Wheat flour",
+    "highFodmap": true
+  },
+  {
+    "description": "Rice flour",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.82,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.16
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312604,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Rice flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, corn, yellow, fine meal, enriched",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.46,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.16
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312603,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Corn flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Onion",
+    "nutrientConversionFactors": [],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 234609,
+        "value": 1,
+        "measureUnit": {
+          "id": 1120,
+          "name": "Onion",
+          "abbreviation": "Onion"
+        },
+        "modifier": "Edible",
+        "gramWeight": 197,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2019
+      },
+      {
+        "id": 312813,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Onion",
+    "highFodmap": true
+  },
+  {
+    "description": "Garlic, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.84
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312811,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Garlic",
+    "highFodmap": true
+  },
+  {
+    "description": "Soy flour",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312700,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Soy flour",
+    "highFodmap": true
+  },
+  {
+    "description": "Banana",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 267488,
+        "value": 1,
+        "measureUnit": {
+          "id": 1119,
+          "name": "Banana",
+          "abbreviation": "Banana"
+        },
+        "modifier": "Peeled",
+        "gramWeight": 110,
+        "sequenceNumber": 1,
+        "amount": 1,
+        "minYearAcquired": 2019
+      },
+      {
+        "id": 312673,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Banana",
+    "highFodmap": false
+  },
+  {
+    "description": "Apple",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312669,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Apple",
+    "highFodmap": true
+  },
+  {
+    "description": "Mushrooms",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.62,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.48
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312808,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Mushrooms",
+    "highFodmap": true
+  },
+  {
+    "description": "Soy milk",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [],
+    "name": "Soy milk",
+    "highFodmap": true
+  },
+  {
+    "description": "Almond milk, unsweetened, plain, shelf stable",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Beverages"
+    },
+    "foodPortions": [],
+    "name": "Unsweetened almond milk",
+    "highFodmap": false
+  },
+  {
+    "description": "Spinach",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312804,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Spinach",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.05,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.12
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312598,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, spelt, whole grain",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.59,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.78
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312597,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Whole-grain spelt flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Semolina flour",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.05,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.12
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312595,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Semolina flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Apple juice, with added vitamin C, from concentrate, shelf stable",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.92
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Apple juice",
+    "highFodmap": true
+  },
+  {
+    "description": "Orange juice",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.92
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Orange juice",
+    "highFodmap": false
+  },
+  {
+    "description": "Grape juice",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.92
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Grape juice",
+    "highFodmap": false
+  },
+  {
+    "description": "Cranberry juice, not fortified, from concentrate, shelf stable",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.92
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Cranberry juice",
+    "highFodmap": false
+  },
+  {
+    "description": "Tomato juice, with added ingredients, from concentrate, shelf stable",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Tomato juice",
+    "highFodmap": false
+  },
+  {
+    "description": "Oat milk, unsweetened, plain, refrigerated",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 0,
+        "nitrogenValue": 6.25,
+        "fatValue": 0,
+        "carbohydrateValue": 0
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Beverages"
+    },
+    "foodPortions": [],
+    "name": "Unsweetened oat milk",
+    "highFodmap": false
+  },
+  {
+    "description": "Bell pepper",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312794,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Bell pepper",
+    "highFodmap": false
+  },
+  {
+    "description": "Buttermilk, low fat",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [],
+    "name": "Low-fat buttermilk",
+    "highFodmap": true
+  },
+  {
+    "description": "Cheese, feta, whole milk, crumbled",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312620,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Feta cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, almond",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312715,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 15,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Almond flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, oat, whole grain",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.46,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.12
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312594,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Oat flour, whole grain",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, potato",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.03
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312796,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Potato flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Peanut butter, creamy",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.46,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.46
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [],
+    "name": "Peanut butter, creamy",
+    "highFodmap": false
+  },
+  {
+    "description": "Sesame butter, creamy",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [],
+    "name": "Sesame butter, creamy",
+    "highFodmap": false
+  },
+  {
+    "description": "Almond butter, creamy",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.18,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.18
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [],
+    "name": "Almond butter, creamy",
+    "highFodmap": false
+  },
+  {
+    "description": "Flaxseed, ground",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312716,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 15,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Flaxseed, ground",
+    "highFodmap": false
+  },
+  {
+    "description": "Cream cheese, full fat, block",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312618,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cream cheese",
+    "highFodmap": true
+  },
+  {
+    "description": "Cream, heavy",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312617,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 15,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Heavy cream",
+    "highFodmap": true
+  },
+  {
+    "description": "Cream, sour, full fat",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312619,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Sour cream",
+    "highFodmap": true
+  },
+  {
+    "description": "Nuts, pine nuts, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312712,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pine nuts",
+    "highFodmap": false
+  },
+  {
+    "description": "Nuts, walnuts, English, halves, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312713,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Walnuts",
+    "highFodmap": false
+  },
+  {
+    "description": "Nuts, pecans, halves, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312711,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pecans, halves",
+    "highFodmap": false
+  },
+  {
+    "description": "Oats",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.46,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.12
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312593,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 40,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Oats",
+    "highFodmap": false
+  },
+  {
+    "description": "Pineapple, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312661,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pineapple",
+    "highFodmap": false
+  },
+  {
+    "description": "Cherries, sweet, dark red, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312660,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cherries",
+    "highFodmap": true
+  },
+  {
+    "description": "Potato",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.03
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312779,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 110,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Potato",
+    "highFodmap": false
+  },
+  {
+    "description": "Sweet potatoes, orange flesh, without skin, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.03
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312780,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 110,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Sweet potato",
+    "highFodmap": false
+  },
+  {
+    "description": "Celery, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.7
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312784,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Celery",
+    "highFodmap": true
+  },
+  {
+    "description": "Cucumber, with peel, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.7
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312785,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cucumber",
+    "highFodmap": false
+  },
+  {
+    "description": "Cabbage",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.7
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312782,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cabbage",
+    "highFodmap": false
+  },
+  {
+    "description": "Strawberries, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312666,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Strawberries",
+    "highFodmap": false
+  },
+  {
+    "description": "Raspberries, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312665,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Raspberries",
+    "highFodmap": false
+  },
+  {
+    "description": "Blueberries, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312663,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Blueberries",
+    "highFodmap": false
+  },
+  {
+    "description": "Grapes",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312662,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Grapes",
+    "highFodmap": false
+  },
+  {
+    "description": "Applesauce, unsweetened, with added vitamin C",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312667,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Applesauce, unsweetened",
+    "highFodmap": true
+  },
+  {
+    "description": "Flour, amaranth",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.85,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.85
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312588,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Amaranth flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, quinoa",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.37,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312586,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Quinoa flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, sorghum",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.28,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312589,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 45,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Sorghum flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, buckwheat",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.37,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.78
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312585,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Buckwheat flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, rye",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.23,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.99
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312587,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Rye flour",
+    "highFodmap": true
+  },
+  {
+    "description": "Flour, barley",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.55,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.95
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312584,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Barley flour",
+    "highFodmap": true
+  },
+  {
+    "description": "Flour, cassava",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.03
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312774,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cassava flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Buckwheat, whole grain",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.37,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.78
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [],
+    "name": "Buckwheat, whole grain",
+    "highFodmap": false
+  },
+  {
+    "description": "Millet, whole grain",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.87,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.12
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [],
+    "name": "Millet, whole grain",
+    "highFodmap": false
+  },
+  {
+    "description": "Rice",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.41,
+        "nitrogenValue": 5.95,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.12
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.95
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312590,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 45,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Rice",
+    "highFodmap": false
+  },
+  {
+    "description": "Ground beef",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Beef Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312562,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 114,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ground beef",
+    "highFodmap": false
+  },
+  {
+    "description": "Pork, ground, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Pork Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312723,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 110,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ground pork",
+    "highFodmap": false
+  },
+  {
+    "description": "Chicken, ground, with additives, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Poultry Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312733,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 114,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ground chicken",
+    "highFodmap": false
+  },
+  {
+    "description": "Nuts, brazilnuts, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.46
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.46,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312709,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Brazil nuts",
+    "highFodmap": false
+  },
+  {
+    "description": "Nuts, cashew nuts, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312710,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cashew nuts",
+    "highFodmap": true
+  },
+  {
+    "description": "Nuts, hazelnuts or filberts, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312705,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Hazelnuts",
+    "highFodmap": false
+  },
+  {
+    "description": "Peanuts, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.46
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.46,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312698,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Peanuts",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, chestnut",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312703,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Chestnut flour",
+    "highFodmap": true
+  },
+  {
+    "description": "Nuts, macadamia nuts, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312704,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Macadamia nuts",
+    "highFodmap": false
+  },
+  {
+    "description": "Nuts, pistachio nuts, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312708,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pistachio nuts",
+    "highFodmap": true
+  },
+  {
+    "description": "Seeds, pumpkin seeds (pepitas), raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312702,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pumpkin seeds (pepitas)",
+    "highFodmap": false
+  },
+  {
+    "description": "Flour, coconut",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Nut and Seed Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312707,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 15,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Coconut flour",
+    "highFodmap": false
+  },
+  {
+    "description": "Beans, cannellini, dry",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312688,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 35,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cannellini beans",
+    "highFodmap": false
+  },
+  {
+    "description": "Chickpeas, (garbanzo beans, bengal gram), dry",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312697,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 35,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Dried chickpeas",
+    "highFodmap": true
+  },
+  {
+    "description": "Lentils, dry",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312694,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 35,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Lentils",
+    "highFodmap": true
+  },
+  {
+    "description": "Blackeye pea, dry",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312692,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 35,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Black-eyed peas",
+    "highFodmap": true
+  },
+  {
+    "description": "Canned beans",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312687,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 130,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Canned beans",
+    "highFodmap": false
+  },
+  {
+    "description": "Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312686,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 130,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Canned chickpeas",
+    "highFodmap": false
+  },
+  {
+    "description": "Peas, green, sweet, canned, sodium added, sugar added, drained and rinsed",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312773,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 130,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Green peas, sweet, canned",
+    "highFodmap": false
+  },
+  {
+    "description": "Pork",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Pork Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312722,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 110,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Pork",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, monterey jack, solid",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312614,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Monterey Jack cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, pasteurized process cheese food or product, American, singles",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312611,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "American cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, provolone, sliced",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312612,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Provolone cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, oaxaca, solid",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312609,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Oaxaca cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, queso fresco, solid",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312615,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Queso fresco",
+    "highFodmap": false
+  },
+  {
+    "description": "Cheese, cotija, solid",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.38,
+        "fatValue": 8.79,
+        "carbohydrateValue": 3.87
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.38
+      }
+    ],
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312610,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 30,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cotija cheese",
+    "highFodmap": false
+  },
+  {
+    "description": "Salmon",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312640,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 115,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Salmon",
+    "highFodmap": false
+  },
+  {
+    "description": "Fish, tilapia, farm raised, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312642,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 115,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Tilapia",
+    "highFodmap": false
+  },
+  {
+    "description": "Crustaceans, shrimp, farm raised, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 4.11
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312641,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 115,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Shrimp",
+    "highFodmap": false
+  },
+  {
+    "description": "Cod",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312639,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 115,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cod",
+    "highFodmap": false
+  },
+  {
+    "description": "Fish, catfish, farm raised, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312637,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 115,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Catfish",
+    "highFodmap": false
+  },
+  {
+    "description": "Crustaceans, crab, blue swimming, lump, pasteurized, refrigerated",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 4.11
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312638,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Blue crab",
+    "highFodmap": false
+  },
+  {
+    "description": "Squash",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312775,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Squash",
+    "highFodmap": false
+  },
+  {
+    "description": "Cabbage, bok choy, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312760,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Bok choy",
+    "highFodmap": false
+  },
+  {
+    "description": "Cauliflower, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312764,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Cauliflower",
+    "highFodmap": true
+  },
+  {
+    "description": "Collards, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312761,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Collards",
+    "highFodmap": false
+  },
+  {
+    "description": "Brussels sprouts, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312766,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Brussels sprouts",
+    "highFodmap": false
+  },
+  {
+    "description": "Beets, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.84
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312763,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Beets",
+    "highFodmap": false
+  },
+  {
+    "description": "Eggplant, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312762,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Eggplant",
+    "highFodmap": false
+  },
+  {
+    "description": "Apricot, with skin, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312651,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Apricot",
+    "highFodmap": true
+  },
+  {
+    "description": "Melons, honeydew, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312654,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Honeydew melon",
+    "highFodmap": true
+  },
+  {
+    "description": "Plantain",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312650,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Plantain",
+    "highFodmap": false
+  },
+  {
+    "description": "Chia seeds, dry, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.3
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.47,
+        "nitrogenValue": 5.3,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.07
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312581,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 45,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Chia seeds",
+    "highFodmap": false
+  },
+  {
+    "description": "Bulgur, dry, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.59,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.78
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312575,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 45,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Bulgur",
+    "highFodmap": false
+  },
+  {
+    "description": "Arugula, baby, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312758,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Arugula",
+    "highFodmap": false
+  },
+  {
+    "description": "Asparagus, green, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312759,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Asparagus, green",
+    "highFodmap": true
+  },
+  {
+    "description": "Avocado, Hass, peeled, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312657,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Avocado",
+    "highFodmap": true
+  },
+  {
+    "description": "Corn, sweet, yellow and white kernels,  fresh, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312757,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Corn",
+    "highFodmap": false
+  },
+  {
+    "description": "Einkorn, grain, dry, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.59,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.78
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312582,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 45,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Einkorn",
+    "highFodmap": false
+  },
+  {
+    "description": "Farro, pearled, dry, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.59,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.78
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312578,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 45,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Farro",
+    "highFodmap": false
+  },
+  {
+    "description": "Fonio, grain, dry, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.87,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 4.12
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312577,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 45,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Fonio",
+    "highFodmap": false
+  },
+  {
+    "description": "Khorasan, grain, dry, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 5.83
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.59,
+        "nitrogenValue": 5.83,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.78
+      }
+    ],
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [
+      {
+        "id": 312579,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 45,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Khorasan wheat",
+    "highFodmap": false
+  },
+  {
+    "description": "Mandarin, seedless, peeled, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312659,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Mandarin",
+    "highFodmap": false
+  },
+  {
+    "description": "Mango",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312656,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Mango",
+    "highFodmap": true
+  },
+  {
+    "description": "Plum, black, with skin, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312652,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Plum",
+    "highFodmap": true
+  },
+  {
+    "description": "Plantains, overripe, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312649,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Overripe plantain",
+    "highFodmap": true
+  },
+  {
+    "description": "Lamb, ground, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Lamb, Veal, and Game Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312684,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 114,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ground lamb",
+    "highFodmap": false
+  },
+  {
+    "description": "Bison, ground, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4.27,
+        "nitrogenValue": 6.25,
+        "fatValue": 9.02,
+        "carbohydrateValue": 3.87
+      }
+    ],
+    "foodCategory": {
+      "description": "Lamb, Veal, and Game Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312683,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 114,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Ground bison",
+    "highFodmap": false
+  },
+  {
+    "description": "Pawpaw, peeled, seeded, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Pawpaw",
+    "highFodmap": false
+  },
+  {
+    "description": "Rutabaga, peeled, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.84
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312752,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Rutabaga",
+    "highFodmap": false
+  },
+  {
+    "description": "Blackberries, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.6
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [
+      {
+        "id": 312647,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 140,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Blackberries",
+    "highFodmap": true
+  },
+  {
+    "description": "Tomatillos, dehusked, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312755,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Tomatillos, dehusked",
+    "highFodmap": false
+  },
+  {
+    "description": "Leeks, bulb and greens, root removed, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.84
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312750,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Leeks",
+    "highFodmap": true
+  },
+  {
+    "description": "Green onion, (scallion), bulb and greens, root removed, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.44,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.57
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312751,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Green onion",
+    "highFodmap": true
+  },
+  {
+    "description": "Shallots, bulb, peeled, root removed, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 2.78,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.84
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [
+      {
+        "id": 312753,
+        "value": 1,
+        "measureUnit": {
+          "id": 1121,
+          "name": "RACC",
+          "abbreviation": "RACC"
+        },
+        "gramWeight": 85,
+        "sequenceNumber": 1,
+        "amount": 1
+      }
+    ],
+    "name": "Shallots",
+    "highFodmap": false
+  },
+  {
+    "description": "Juice, prune, shelf-stable",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.92
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Prune juice",
+    "highFodmap": true
+  },
+  {
+    "description": "Juice, pomegranate, from concentrate, shelf-stable",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.92
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Pomegranate juice",
+    "highFodmap": true
+  },
+  {
+    "description": "Juice, tart cherry, from concentrate, shelf-stable",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 3.36,
+        "nitrogenValue": 6.25,
+        "fatValue": 8.37,
+        "carbohydrateValue": 3.92
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Tart cherry juice",
+    "highFodmap": true
+  },
+  {
+    "description": "Anchovies, canned in olive oil, with salt, drained",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Anchovies",
+    "highFodmap": false
+  },
+  {
+    "description": "Beet greens, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Beet greens",
+    "highFodmap": false
+  },
+  {
+    "description": "Fennel, bulb, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Fennel, bulb",
+    "highFodmap": false
+  },
+  {
+    "description": "Halibut, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Halibut",
+    "highFodmap": false
+  },
+  {
+    "description": "Lobster, tail only, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Lobster",
+    "highFodmap": false
+  },
+  {
+    "description": "Mahi mahi, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Mahi mahi",
+    "highFodmap": false
+  },
+  {
+    "description": "Parsnips, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Parsnips",
+    "highFodmap": false
+  },
+  {
+    "description": "Hot peppers",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Hot peppers",
+    "highFodmap": false
+  },
+  {
+    "description": "Radicchio, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Radicchio",
+    "highFodmap": false
+  },
+  {
+    "description": "Radishes, red, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Radishes, red",
+    "highFodmap": false
+  },
+  {
+    "description": "Scallops, bay, Patagonian, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Bay scallops",
+    "highFodmap": false
+  },
+  {
+    "description": "Scallops, sea, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Sea scallops",
+    "highFodmap": false
+  },
+  {
+    "description": "Sea bass, Chilean, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Sea bass",
+    "highFodmap": false
+  },
+  {
+    "description": "Snapper, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Snapper",
+    "highFodmap": false
+  },
+  {
+    "description": "Snow crab, legs only, frozen  ",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Snow crab",
+    "highFodmap": false
+  },
+  {
+    "description": "Squid (calamari), frozen, tubes only",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Calamari",
+    "highFodmap": false
+  },
+  {
+    "description": "Swordfish, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Swordfish",
+    "highFodmap": false
+  },
+  {
+    "description": "Tuna, ahi or yellowfin, frozen, wild caught",
+    "nutrientConversionFactors": [
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      },
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      }
+    ],
+    "foodCategory": {
+      "description": "Finfish and Shellfish Products"
+    },
+    "foodPortions": [],
+    "name": "Ahi or yellowfin tuna",
+    "highFodmap": false
+  },
+  {
+    "description": "Turnips, raw",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Vegetables and Vegetable Products"
+    },
+    "foodPortions": [],
+    "name": "Turnips",
+    "highFodmap": false
+  },
+  {
+    "description": "Watermelon",
+    "nutrientConversionFactors": [
+      {
+        "type": ".CalorieConversionFactor",
+        "proteinValue": 4,
+        "nitrogenValue": 6.25,
+        "fatValue": 9,
+        "carbohydrateValue": 4
+      },
+      {
+        "type": ".ProteinConversionFactor",
+        "value": 6.25
+      }
+    ],
+    "foodCategory": {
+      "description": "Fruits and Fruit Juices"
+    },
+    "foodPortions": [],
+    "name": "Watermelon",
+    "highFodmap": true
+  },
+  {
+    "description": "Bread, wheat",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Grains and Baked Products"
+    },
+    "foodPortions": [],
+    "name": "Wheat bread",
+    "highFodmap": true
+  },
+  {
+    "description": "Toast",
+    "name": "Toast",
+    "highFodmap": true
+  },
+  {
+    "description": "Pasta, wheat, cooked",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Grains and Pasta"
+    },
+    "foodPortions": [],
+    "name": "Wheat pasta",
+    "highFodmap": true
+  },
+  {
+    "description": "Rice noodles, cooked",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Grains and Pasta"
+    },
+    "foodPortions": [],
+    "name": "Rice noodles",
+    "highFodmap": false
+  },
+  {
+    "description": "Tofu, firm",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [],
+    "name": "Firm tofu",
+    "highFodmap": false
+  },
+  {
+    "description": "Tofu, silken",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Legumes and Legume Products"
+    },
+    "foodPortions": [],
+    "name": "Silken tofu",
+    "highFodmap": true
+  },
+  {
+    "description": "Milk, lactose-free",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [],
+    "name": "Lactose-free milk",
+    "highFodmap": false
+  },
+  {
+    "description": "Coffee, brewed, black",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Beverages"
+    },
+    "foodPortions": [],
+    "name": "Black coffee",
+    "highFodmap": false
+  },
+  {
+    "description": "Tea, brewed, black",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Beverages"
+    },
+    "foodPortions": [],
+    "name": "Black tea",
+    "highFodmap": false
+  },
+  {
+    "description": "Honey",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Sweets"
+    },
+    "foodPortions": [],
+    "name": "Honey",
+    "highFodmap": true
+  },
+  {
+    "description": "Syrup, maple",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Sweets"
+    },
+    "foodPortions": [],
+    "name": "Maple syrup",
+    "highFodmap": false
+  },
+  {
+    "description": "Popcorn, air-popped",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Snacks"
+    },
+    "foodPortions": [],
+    "name": "Popcorn",
+    "highFodmap": false
+  },
+  {
+    "description": "Quinoa, cooked",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Cereal Grains and Pasta"
+    },
+    "foodPortions": [],
+    "name": "Quinoa",
+    "highFodmap": false
+  },
+  {
+    "description": "Oil, garlic-infused",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Fats and Oils"
+    },
+    "foodPortions": [],
+    "name": "Garlic-infused oil",
+    "highFodmap": false
+  },
+  {
+    "description": "Tortillas, corn",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Grains and Baked Products"
+    },
+    "foodPortions": [],
+    "name": "Corn tortillas",
+    "highFodmap": false
+  },
+  {
+    "description": "Tortillas, wheat",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Grains and Baked Products"
+    },
+    "foodPortions": [],
+    "name": "Wheat tortillas",
+    "highFodmap": true
+  },
+  {
+    "description": "Soy sauce, regular",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Soups, Sauces, and Gravies"
+    },
+    "foodPortions": [],
+    "name": "Soy sauce",
+    "highFodmap": false
+  },
+  {
+    "description": "Yogurt, plain, lactose-free",
+    "nutrientConversionFactors": {},
+    "foodCategory": {
+      "description": "Dairy and Egg Products"
+    },
+    "foodPortions": [],
+    "name": "Lactose-free yogurt",
+    "highFodmap": false
+  }
+]

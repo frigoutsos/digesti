@@ -7,9 +7,6 @@ import SwiftUI
 //import SwiftData
 
 struct ContentView: View {
-    // Get access to the model context to pass to the watch handler
-//    @Environment(\.modelContext) private var modelContext
-
     // Load our navigation manager
     @State private var navigationManager = NavigationManager.shared
     
@@ -64,10 +61,6 @@ struct ContentView: View {
                 }
             }
             .tint(.accent)
-//            .task {
-//                // Start WatchConnectivity handler
-//                WatchConnectivityHandler.shared.start(with: modelContext)
-//            }
         }
         .environment(navigationManager)
         .onAppear {

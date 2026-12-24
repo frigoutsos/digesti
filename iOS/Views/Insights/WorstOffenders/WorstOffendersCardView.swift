@@ -47,6 +47,7 @@ struct WorstOffendersCardView: View {
                     offenderRow(
                         icon:     "toilet.fill",
                         symptom:  "Consistency",
+                        scaleMaximum: 7,
                         offender: worstConsistency
                     )
                     offenderRow(
@@ -70,7 +71,12 @@ struct WorstOffendersCardView: View {
     }
 
     @ViewBuilder
-    private func offenderRow(icon: String, symptom: String, offender: Offender?) -> some View {
+    private func offenderRow(
+        icon: String,
+        symptom: String,
+        scaleMaximum: Int = 5,
+        offender: Offender?
+    ) -> some View {
         HStack(spacing: 8) {
             Image(systemName: icon)
                 .foregroundStyle(.accent)
@@ -88,7 +94,7 @@ struct WorstOffendersCardView: View {
 
                     Text(o.isRate
                          ? String(format: "%.0f%% of episodes", o.value * 100)
-                         : String(format: "avg %.1f / 10", o.value)
+                         : String(format: "avg %.1f / %d", o.value, scaleMaximum)
                     )
                     .font(.caption)
                     .foregroundStyle(.secondary)

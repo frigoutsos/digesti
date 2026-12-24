@@ -9,7 +9,7 @@ struct TrendLineInfo {
     let xMax: Double
     let slope: Double
     let intercept: Double
-    func yAt(_ x: Double) -> Double { (slope * x + intercept).clamped(to: 0...10) }
+    func yAt(_ x: Double) -> Double { (slope * x + intercept).clamped(to: 0...5) }
 }
 
 func trendLine(pairs: [HealthEpisodePair]) -> TrendLineInfo? {

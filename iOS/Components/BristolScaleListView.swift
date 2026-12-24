@@ -8,19 +8,10 @@ import os
 
 struct BristolScaleListView: View {
     var body: some View {
-        // Hacky workaround to avoid padding watchOS
-        #if os(watchOS)
-        ScrollView {
-            stackContent
-        }
-        
-        #else
         ScrollView {
             stackContent
                 .padding()
         }
-        
-        #endif
     }
     
     @ViewBuilder

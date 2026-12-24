@@ -44,9 +44,10 @@ struct StressCorrelationCardView: View {
 
                     // Trend line
                     if let trend = viewModel.getTrendline(from: viewModel.getPoints(from: episodes)) {
-                        let xMin = 1.0, xMax = 10.0
-                        let yMin = max(0.5, trend.slope * xMin + trend.intercept)
-                        let yMax = min(10.5, trend.slope * xMax + trend.intercept)
+                        let xMin = 1.0, xMax = 5.0
+                        let yMaxBound = viewModel.selectedSymptom.maximumValue + 0.5
+                        let yMin = min(yMaxBound, max(0.5, trend.slope * xMin + trend.intercept))
+                        let yMax = min(yMaxBound, max(0.5, trend.slope * xMax + trend.intercept))
                         LineMark(
                             x: .value("Stress", xMin),
                             y: .value(viewModel.selectedSymptom.rawValue, yMin)
@@ -57,10 +58,12 @@ struct StressCorrelationCardView: View {
                         )
                     }
                 }
-                .chartXScale(domain: 0.5...10.5)
-                .chartYScale(domain: 0.5...10.5)
-                .chartXAxisLabel("Stress (1–10)")
-                .chartYAxisLabel(viewModel.selectedSymptom.rawValue)
+                .chartXScale(domain: 0.5...5.5)
+                .chartYScale(domain: 0.5...(viewModel.selectedSymptom.maximumValue + 0.5))
+                .chartXAxisLabel("Stress (1–5)")
+                .chartYAxisLabel(
+                    "\(viewModel.selectedSymptom.rawValue) (1–\(Int(viewModel.selectedSymptom.maximumValue)))"
+                )
                 .frame(height: 220)
 
                 // Correlation summary

@@ -144,14 +144,15 @@ func computeFoodImpacts(
         let avgEffort = eps.map { Double($0.stoolEffort) }.reduce(0, +) / n
         let bloatingRate = Double(eps.filter { $0.bloating }.count) / n
 
-        // Composite score: equal-weighted average of all symptom scores.
-        // Bloating rate (0–1) is scaled to 0–10 to match the other metrics.
+        // Normalize consistency and bloating to the same 1–5 range as other symptoms.
+        let normalizedConsistency = 1 + ((avgConsistency - 1) / 6) * 4
+        let normalizedBloating = 1 + bloatingRate * 4
         let composite = (
             avgIntensity +
-            avgConsistency +
+            normalizedConsistency +
             avgUrgency +
             avgEffort +
-            bloatingRate * 10
+            normalizedBloating
         ) / 5.0
 
         impacts.append(FoodImpact(
@@ -166,6 +167,14 @@ func computeFoodImpacts(
         ))
     }
 
-    // Sort by composite score descending
-    return impacts.sorted { $0.compositeScore > $1.compositeScore }
+    // Break score ties consistently so dictionary iteration cannot change row order.
+    return impacts.sorted {
+        if $0.compositeScore != $1.compositeScore {
+            return $0.compositeScore > $1.compositeScore
+        }
+        if $0.food.name != $1.food.name {
+            return $0.food.name < $1.food.name
+        }
+        return $0.id < $1.id
+    }
 }

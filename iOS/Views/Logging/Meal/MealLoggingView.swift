@@ -31,6 +31,12 @@ struct MealLoggingView: View {
                 .searchable(text: $viewModel.searchText, prompt: "Search foods…")
                 .autocorrectionDisabled()
 
+                if !viewModel.canSave {
+                    Label("Select at least one food to enable saving.", systemImage: "info.circle")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+
                 // Display all content, or just results if searching
                 ScrollView {
                     if viewModel.searchText.isEmpty {
@@ -101,13 +107,14 @@ struct MealLoggingView: View {
                             try viewModel.saveMeal(modelContext: modelContext)
                             dismiss()
                         } catch {
-                            print("Failed to save episode: ", error)
+                            print("Failed to save meal: ", error)
                         }
                     } label: {
                         Image(systemName: "checkmark")
                     }
-                    // Provide user with a success haptic upon saving the episode
+                    // Provide user with a success haptic upon saving the meal
                     .sensoryFeedback(.success, trigger: viewModel.didSave)
+                    .disabled(!viewModel.canSave)
                 }
             }
         }

@@ -48,7 +48,7 @@ struct ActivityInsightCardView: View {
                 }
                 .chartXAxisLabel("Active calories (kcal)")
                 .chartYAxisLabel("Intensity")
-                .chartYScale(domain: 0...10)
+                .chartYScale(domain: 0...5)
                 .frame(height: 200)
 
                 if let r {

@@ -37,21 +37,36 @@ struct TriggersCardView: View {
 
     @ViewBuilder
     private func foodRow(impact: FoodImpact, rank: Int) -> some View {
-        let isExpanded = expanded.contains(impact.id)
-
         VStack(alignment: .leading, spacing: 6) {
-
-            // Main row — tap to expand
-            Button {
-                if isExpanded {
-                    expanded.remove(impact.id)
-                } else {
-                    expanded.insert(impact.id)
+            DisclosureGroup(isExpanded: Binding(
+                get: { expanded.contains(impact.id) },
+                set: { isExpanded in
+                    if isExpanded {
+                        expanded.insert(impact.id)
+                    } else {
+                        expanded.remove(impact.id)
+                    }
                 }
+            )) {
+                VStack(spacing: 4) {
+                    detailMetric(label: "Intensity", value: impact.avgIntensity, maximum: 5)
+                    detailMetric(label: "Consistency", value: impact.avgConsistency, maximum: 7)
+                    detailMetric(label: "Urgency", value: impact.avgUrgency, maximum: 5)
+                    detailMetric(label: "Effort", value: impact.avgEffort, maximum: 5)
+
+                    HStack {
+                        Text("Bloating rate")
+                            .foregroundStyle(.secondary)
+                        Spacer()
+                        Text(String(format: "%.0f%%", impact.bloatingRate * 100))
+                            .fontWeight(.semibold)
+                    }
+                    .font(.caption)
+                }
+                .padding(.leading, 34)
+                .padding(.top, 2)
             } label: {
                 HStack(spacing: 10) {
-
-                    // Rank badge
                     Text("\(rank)")
                         .font(.caption.bold())
                         .foregroundStyle(.white)
@@ -67,7 +82,7 @@ struct TriggersCardView: View {
                     Spacer()
 
                     // Composite score pill
-                    Text(String(format: "%.1f", impact.compositeScore))
+                    Text(String(format: "%.1f / 5", impact.compositeScore))
                         .font(.caption.bold())
                         .padding(.horizontal, 8)
                         .padding(.vertical, 3)
@@ -78,37 +93,11 @@ struct TriggersCardView: View {
                     Text("\(impact.episodeCount) ep\(impact.episodeCount == 1 ? "" : "s")")
                         .font(.caption)
                         .foregroundStyle(.secondary)
-
-                    Image(systemName: isExpanded ? "chevron.up" : "chevron.down")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
                 }
-            }
-            .buttonStyle(.plain)
-
-            // Expanded detail
-            if isExpanded {
-                VStack(spacing: 4) {
-                    detailMetric(label: "Intensity", value: impact.avgIntensity)
-                    detailMetric(label: "Consistency", value: impact.avgConsistency)
-                    detailMetric(label: "Urgency", value: impact.avgUrgency)
-                    detailMetric(label: "Effort", value: impact.avgEffort)
-
-                    HStack {
-                        Text("Bloating rate")
-                            .foregroundStyle(.secondary)
-                        Spacer()
-                        Text(String(format: "%.0f%%", impact.bloatingRate * 100))
-                            .fontWeight(.semibold)
-                    }
-                    .font(.caption)
-                }
-                .padding(.leading, 34)
-                .padding(.top, 2)
-                .transition(.opacity.combined(with: .move(edge: .top)))
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .contentShape(Rectangle())
             }
         }
-        .animation(.easeInOut(duration: 0.2), value: isExpanded)
 
         if rank < impacts.count {
             Divider().padding(.leading, 34)
@@ -116,12 +105,12 @@ struct TriggersCardView: View {
     }
 
     @ViewBuilder
-    private func detailMetric(label: String, value: Double) -> some View {
+    private func detailMetric(label: String, value: Double, maximum: Int) -> some View {
         HStack {
             Text(label)
                 .foregroundStyle(.secondary)
             Spacer()
-            Text(String(format: "%.1f / 10", value))
+            Text(String(format: "%.1f / %d", value, maximum))
                 .fontWeight(.semibold)
         }
         .font(.caption)
@@ -138,9 +127,9 @@ struct TriggersCardView: View {
 
     private func scoreColor(_ score: Double) -> Color {
         switch score {
-        case 7...:  return .red
-        case 5...:  return .orange
-        case 3...:  return .yellow
+        case 4...:  return .red
+        case 3...:  return .orange
+        case 2...:  return .yellow
         default:    return .green
         }
     }
