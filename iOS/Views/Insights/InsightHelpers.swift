@@ -17,12 +17,17 @@ func insightCard<Content: View>(
     @ViewBuilder content: () -> Content
 ) -> some View {
     VStack(alignment: .leading, spacing: 12) {
-        Label(title, systemImage: icon)
-            .font(.headline)
-            .foregroundStyle(.secondary)
+        Label {
+            Text(title)
+                .foregroundStyle(.primary)
+        } icon: {
+            Image(systemName: icon)
+                .foregroundStyle(.accent)
+        }
+        .font(.headline)
         
         Text(caption)
-            .font(.caption)
+            .font(.footnote)
             .foregroundStyle(.secondary)
             .multilineTextAlignment(.leading)
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -32,8 +37,8 @@ func insightCard<Content: View>(
         content()
     }
     .padding()
-    .background(Color(.systemGray6))
-    .clipShape(RoundedRectangle(cornerRadius: 16))
+    .background(Color(.secondarySystemGroupedBackground))
+    .clipShape(RoundedRectangle(cornerRadius: 20))
 }
 
 @ViewBuilder

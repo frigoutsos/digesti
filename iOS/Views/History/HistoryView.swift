@@ -25,8 +25,9 @@ struct HistoryView: View {
 
     var body: some View {
         NavigationStack {
-            // Allow user to go between viewing episodes and meals
-            VStack {
+            VStack(spacing: 0) {
+                historyHeader
+
                 Picker("History Type", selection: $navigationManager.activeHistory) {
                     ForEach(NavigationManager.HistoryType.allCases) { type in
                         Text(type.rawValue).tag(type)
@@ -34,8 +35,8 @@ struct HistoryView: View {
                 }
                 .pickerStyle(.segmented)
                 .padding(.horizontal)
-                
-                // Choose which history to show depending on the user's selection
+                .padding(.bottom, 8)
+
                 switch navigationManager.activeHistory {
                 case .episode:
                     episodeView
@@ -46,44 +47,97 @@ struct HistoryView: View {
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Color(.systemGroupedBackground))
             .navigationTitle("History")
         }
     }
-    
-    // Display episodes if the user selected to view episodes
+
+    private var historyHeader: some View {
+        let isShowingEpisodes = navigationManager.activeHistory != .meal
+        let totalCount = isShowingEpisodes ? episodes.count : meals.count
+        let calendar = Calendar.current
+        let todayCount = isShowingEpisodes
+            ? episodes.filter { calendar.isDateInToday($0.onset) }.count
+            : meals.filter { calendar.isDateInToday($0.date) }.count
+        let itemName = isShowingEpisodes ? "episodes" : "meals"
+
+        return VStack(alignment: .leading, spacing: 14) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Your timeline")
+                    .font(.title2.weight(.bold))
+
+                Text("Episodes and meals, organized day by day.")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+
+            HStack(spacing: 12) {
+                historyStat(value: totalCount, title: "Total \(itemName)", icon: "clock")
+                historyStat(value: todayCount, title: "Today", icon: "sun.max")
+            }
+        }
+        .padding(.horizontal)
+        .padding(.top, 12)
+        .padding(.bottom, 12)
+    }
+
+    private func historyStat(value: Int, title: String, icon: String) -> some View {
+        HStack(spacing: 10) {
+            Image(systemName: icon)
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(.accent)
+                .frame(width: 36, height: 36)
+                .background(Color.accentColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 11))
+
+            VStack(alignment: .leading, spacing: 2) {
+                Text("\(value)")
+                    .font(.headline)
+                    .contentTransition(.numericText())
+                Text(title)
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+            }
+
+            Spacer(minLength: 0)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(12)
+        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 16))
+    }
+
     private var episodeView: some View {
         List {
             let filteredEpisodes = viewModel.filteredEpisodes(from: episodes)
+            let isSearching = !viewModel.searchText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             let episodesByDay = Dictionary(grouping: filteredEpisodes) {
                 Calendar.current.startOfDay(for: $0.onset)
             }
             let days = episodesByDay.keys.sorted(by: >)
 
-            // If the list is empty, and the user is not searching, say there is nothing to display
-            if (filteredEpisodes.isEmpty && viewModel.searchText.isEmpty) {
-                ContentUnavailableView("No Episodes",
-                                       systemImage: "clock.arrow.trianglehead.counterclockwise.rotate.90",
-                                       description: Text("No episodes to display."))
+            if filteredEpisodes.isEmpty {
+                ContentUnavailableView(
+                    isSearching ? "No results" : "No episodes",
+                    systemImage: isSearching
+                        ? "magnifyingglass"
+                        : "clock.arrow.trianglehead.counterclockwise.rotate.90",
+                    description: Text(
+                        isSearching
+                            ? "No episodes match \(viewModel.searchText)."
+                            : "Episodes you log will appear here."
+                    )
+                )
                     .listRowBackground(Color.clear)
                     .foregroundStyle(.secondary)
-            }
-            
-            // If the user is searching, and there are no hits, say that there were no hits
-            if (!viewModel.searchText.isEmpty && filteredEpisodes.isEmpty) {
-                ContentUnavailableView("No Results",
-                                       systemImage: "magnifyingglass",
-                                       description: Text("No episodes matching \(viewModel.searchText) found."))
-                    .listRowBackground(Color.clear)
-                    .foregroundStyle(.secondary)
-            // Otherwise, if there are episodes, display them filtered (will display all if the user is not searching)
-            } else if (!filteredEpisodes.isEmpty) {
-                // If the user is searching, tell them that we are displaying results
-                if (!viewModel.searchText.isEmpty) {
-                    Text("Search results for \(viewModel.searchText): ")
+            } else {
+                if isSearching {
+                    Text("Results for “\(viewModel.searchText)”")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
                 }
-                
+
                 ForEach(days, id: \.self) { day in
                     Section {
                         let dayEpisodes = episodesByDay[day] ?? []
@@ -91,121 +145,230 @@ struct HistoryView: View {
                             Button {
                                 viewModel.selectedEpisode = episode
                             } label: {
-                                VStack(alignment: .leading, spacing: 6) {
-                                    Text(episode.onset.formatted(date: .omitted, time: .shortened))
-                                        .font(.headline)
-                                        .foregroundStyle(.primary)
-
-                                    Text("Bowel movement: \(episode.movement.formatted(date: .abbreviated, time: .shortened))")
-                                        .font(.subheadline)
-                                        .foregroundStyle(.secondary)
-
-                                    Text("Intensity: \(episode.intensity)/5 · Stress: \(episode.stress)/5\(episode.bloating ? " · Bloating" : "")")
-                                        .font(.subheadline)
-                                        .foregroundStyle(.secondary)
-                                }
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                                .contentShape(Rectangle())
+                                EpisodeHistoryRow(episode: episode)
                             }
                             .buttonStyle(.plain)
+                            .listRowInsets(EdgeInsets(top: 5, leading: 16, bottom: 5, trailing: 16))
+                            .listRowBackground(Color.clear)
+                            .listRowSeparator(.hidden)
                         }
                         .onDelete { indexSet in
-                            indexSet.map { dayEpisodes[$0] }.forEach(modelContext.delete)
-                            do {
-                                try modelContext.save()
-                            } catch {
-                                print("Failed to delete episode: ", error)
-                            }
+                            deleteEpisodes(at: indexSet, from: dayEpisodes)
                         }
                     } header: {
-                        Text(day.formatted(date: .long, time: .omitted))
+                        dayHeader(day, count: episodesByDay[day]?.count ?? 0, itemName: "episode")
                     }
                 }
             }
         }
+        .listStyle(.insetGrouped)
+        .scrollContentBackground(.hidden)
         .searchable(text: $viewModel.searchText, prompt: "Search episodes…")
         .autocorrectionDisabled()
         .sheet(item: $viewModel.selectedEpisode) { episode in
             episodeSheet(for: episode)
         }
     }
-    
-    // Show the episode summary and provide a separate route to editing.
+
+    private func dayHeader(_ day: Date, count: Int, itemName: String) -> some View {
+        HStack {
+            Text(day.formatted(date: .complete, time: .omitted))
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(.primary)
+            Spacer()
+            Text("\(count) \(itemName)\(count == 1 ? "" : "s")")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+        }
+        .textCase(nil)
+    }
+
+    private func deleteEpisodes(at indexSet: IndexSet, from dayEpisodes: [Episode]) {
+        indexSet.map { dayEpisodes[$0] }.forEach(modelContext.delete)
+        do {
+            try modelContext.save()
+        } catch {
+            print("Failed to delete episode: ", error)
+        }
+    }
+
+    private func deleteMeals(at indexSet: IndexSet, from dayMeals: [Meal]) {
+        indexSet.map { dayMeals[$0] }.forEach(modelContext.delete)
+        do {
+            try modelContext.save()
+        } catch {
+            print("Failed to delete meal: ", error)
+        }
+    }
+
     private func episodeSheet(for episode: Episode) -> some View {
         EpisodeHistorySheet(episode: episode)
     }
-    
-    // Display meals if the user selected to view meals
+
     private var mealView: some View {
         List {
             let filteredMeals = viewModel.filteredMeals(from: meals)
+            let isSearching = !viewModel.searchText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             let mealsByDay = Dictionary(grouping: filteredMeals) {
                 Calendar.current.startOfDay(for: $0.date)
             }
             let days = mealsByDay.keys.sorted(by: >)
 
-            if filteredMeals.isEmpty && viewModel.searchText.isEmpty {
-                ContentUnavailableView("No Meals",
-                                       systemImage: "clock.arrow.trianglehead.counterclockwise.rotate.90",
-                                       description: Text("No meals to display."))
+            if filteredMeals.isEmpty {
+                ContentUnavailableView(
+                    isSearching ? "No results" : "No meals",
+                    systemImage: isSearching
+                        ? "magnifyingglass"
+                        : "clock.arrow.trianglehead.counterclockwise.rotate.90",
+                    description: Text(
+                        isSearching
+                            ? "No meals match \(viewModel.searchText)."
+                            : "Meals you log will appear here."
+                    )
+                )
                     .listRowBackground(Color.clear)
                     .foregroundStyle(.secondary)
-            }
-            
-            if !viewModel.searchText.isEmpty && filteredMeals.isEmpty {
-                ContentUnavailableView("No Results",
-                                       systemImage: "magnifyingglass",
-                                       description: Text("No meals matching \(viewModel.searchText) found."))
-                    .listRowBackground(Color.clear)
-                    .foregroundStyle(.secondary)
-            } else if !filteredMeals.isEmpty {
-                if !viewModel.searchText.isEmpty {
-                    Text("Search results for \(viewModel.searchText): ")
+            } else {
+                if isSearching {
+                    Text("Results for “\(viewModel.searchText)”")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
                 }
 
                 ForEach(days, id: \.self) { day in
+                    let dayMeals = mealsByDay[day] ?? []
                     Section {
-                        let dayMeals = mealsByDay[day] ?? []
                         ForEach(dayMeals) { meal in
                             Button {
                                 viewModel.selectedMeal = meal
                             } label: {
-                                VStack(alignment: .leading, spacing: 6) {
-                                    Text(meal.date.formatted(date: .omitted, time: .shortened))
-                                        .font(.headline)
-                                        .foregroundStyle(.primary)
-
-                                    Text(meal.foods.map(\.name).joined(separator: ", "))
-                                        .font(.subheadline)
-                                        .foregroundStyle(.secondary)
-                                        .lineLimit(2)
-                                }
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                                .contentShape(Rectangle())
+                                MealHistoryRow(meal: meal)
                             }
                             .buttonStyle(.plain)
+                            .listRowInsets(EdgeInsets(top: 5, leading: 16, bottom: 5, trailing: 16))
+                            .listRowBackground(Color.clear)
+                            .listRowSeparator(.hidden)
                         }
                         .onDelete { indexSet in
-                            indexSet.map { dayMeals[$0] }.forEach(modelContext.delete)
-                            do {
-                                try modelContext.save()
-                            } catch {
-                                print("Failed to delete meal: ", error)
-                            }
+                            deleteMeals(at: indexSet, from: dayMeals)
                         }
                     } header: {
-                        Text(day.formatted(date: .long, time: .omitted))
+                        dayHeader(day, count: dayMeals.count, itemName: "meal")
                     }
                 }
             }
         }
+        .listStyle(.insetGrouped)
+        .scrollContentBackground(.hidden)
         .searchable(text: $viewModel.searchText, prompt: "Search meals…")
         .autocorrectionDisabled()
         .sheet(item: $viewModel.selectedMeal) { meal in
             MealEditorSheet(meal: meal)
         }
+    }
+}
+
+private struct EpisodeHistoryRow: View {
+    let episode: Episode
+
+    private var intensityColor: Color {
+        getColor(for: episode.intensity)
+    }
+
+    var body: some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: "waveform.path.ecg")
+                .font(.headline)
+                .foregroundStyle(.accent)
+                .frame(width: 42, height: 42)
+                .background(Color.accentColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 13))
+
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(spacing: 8) {
+                    Text(episode.onset.formatted(date: .omitted, time: .shortened))
+                        .font(.headline)
+                        .foregroundStyle(.primary)
+
+                    Spacer(minLength: 4)
+
+                    Text("Intensity \(episode.intensity)/5")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(intensityColor)
+                        .padding(.horizontal, 9)
+                        .padding(.vertical, 5)
+                        .background(intensityColor.opacity(0.14), in: Capsule())
+                }
+
+                Label("Stress \(episode.stress)/5", systemImage: "brain.head.profile")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+
+                Label(
+                    "Bowel movement at \(episode.movement.formatted(date: .omitted, time: .shortened))",
+                    systemImage: "toilet.fill"
+                )
+                .font(.caption)
+                .foregroundStyle(.secondary)
+
+                if episode.bloating {
+                    Label("Bloating", systemImage: "balloon.fill")
+                        .font(.caption.weight(.medium))
+                        .foregroundStyle(.accent)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(14)
+        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
+        .contentShape(RoundedRectangle(cornerRadius: 18))
+    }
+}
+
+private struct MealHistoryRow: View {
+    let meal: Meal
+
+    var body: some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: "fork.knife")
+                .font(.headline)
+                .foregroundStyle(.accent)
+                .frame(width: 42, height: 42)
+                .background(Color.accentColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 13))
+
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(spacing: 8) {
+                    Text(meal.date.formatted(date: .omitted, time: .shortened))
+                        .font(.headline)
+                        .foregroundStyle(.primary)
+
+                    Spacer(minLength: 4)
+
+                    Text("\(meal.foods.count) food\(meal.foods.count == 1 ? "" : "s")")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(.accent)
+                        .padding(.horizontal, 9)
+                        .padding(.vertical, 5)
+                        .background(Color.accentColor.opacity(0.12), in: Capsule())
+                }
+
+                if meal.foods.isEmpty {
+                    Text("No foods recorded")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                } else {
+                    Text(meal.foods.map(\.name).joined(separator: " · "))
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(2)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(14)
+        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
+        .contentShape(RoundedRectangle(cornerRadius: 18))
     }
 }
 

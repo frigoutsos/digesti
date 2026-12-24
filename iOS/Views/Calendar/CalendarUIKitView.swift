@@ -18,6 +18,8 @@ struct CalendarUIKitView: UIViewRepresentable {
     func makeUIView(context: Context) -> UICalendarView {
         let calendarView = UICalendarView()
         calendarView.delegate = context.coordinator
+        calendarView.tintColor = UIColor(Color.accent)
+        calendarView.backgroundColor = .clear
         let selectionBehavior = UICalendarSelectionSingleDate(delegate: context.coordinator)
         context.coordinator.selectionBehavior = selectionBehavior
         calendarView.selectionBehavior = selectionBehavior

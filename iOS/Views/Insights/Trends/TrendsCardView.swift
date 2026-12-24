@@ -16,9 +16,14 @@ struct TrendsCardView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label("Averages (\(range.rawValue))", systemImage: "chart.line.uptrend.xyaxis")
-                .font(.headline)
-                .foregroundStyle(.secondary)
+            Label {
+                Text("Averages (\(range.rawValue))")
+                    .foregroundStyle(.primary)
+            } icon: {
+                Image(systemName: "chart.line.uptrend.xyaxis")
+                    .foregroundStyle(.accent)
+            }
+            .font(.headline)
 
             Text("Arrows compare this range with all-time averages.")
                 .font(.caption)
@@ -72,8 +77,8 @@ struct TrendsCardView: View {
             }
         }
         .padding()
-        .background(Color(.systemGray6))
-        .clipShape(RoundedRectangle(cornerRadius: 16))
+        .background(Color(.secondarySystemGroupedBackground))
+        .clipShape(RoundedRectangle(cornerRadius: 20))
     }
 
     @ViewBuilder
