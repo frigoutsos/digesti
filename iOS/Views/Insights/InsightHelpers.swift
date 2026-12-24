@@ -24,6 +24,8 @@ func insightCard<Content: View>(
         Text(caption)
             .font(.caption)
             .foregroundStyle(.secondary)
+            .multilineTextAlignment(.leading)
+            .frame(maxWidth: .infinity, alignment: .leading)
         
         Divider()
         

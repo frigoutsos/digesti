@@ -62,11 +62,10 @@ struct DietaryInsightCardView: View {
 
     var body: some View {
         insightCard(
-            title:   "Dietary Data & Episodes",
+            title:   "Dietary data & episodes",
             icon:    "fork.knife.circle.fill",
-            caption: "Nutritional intake on episode days from Apple Health."
+            caption: "Nutritional intake on episode days, based on Apple Health data."
         ) {
-            // Replace the Picker and its .pickerStyle modifier with this:
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 8) {
                     ForEach(DietaryMetric.allCases) { metric in
@@ -118,7 +117,8 @@ struct DietaryInsightCardView: View {
                 if let r {
                     Text(correlationSummary(r: r, healthMetric: selectedMetric.rawValue.lowercased(), symptom: "intensity"))
                         .font(.caption).foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .center)
+                        .multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
         }

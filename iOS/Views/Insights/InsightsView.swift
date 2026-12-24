@@ -20,8 +20,12 @@ struct InsightsView: View {
     @ObservedObject var healthService = HealthKitService.shared
     
     // Store these as computed properties to avoid recalculating
-    var filteredEpisodes: [Episode] { viewModel.episodesInRange(from: episodes) }
-    var filteredMeals: [Meal] { viewModel.mealsInRange(from: meals) }
+    var filteredEpisodes: [Episode] {
+        viewModel.episodesInRange(from: episodes)
+    }
+    var filteredMeals: [Meal] {
+        viewModel.mealsInRange(from: meals)
+    }
     
     var body: some View {
         ScrollView {
@@ -36,9 +40,9 @@ struct InsightsView: View {
                 .pickerStyle(.segmented)
                 .padding(.horizontal)
                 
-                if viewModel.episodesInRange(from: episodes).isEmpty {
+                if filteredEpisodes.isEmpty {
                     ContentUnavailableView(
-                        "No Episodes",
+                        "No episodes",
                         systemImage: "chart.bar.xaxis",
                         description: Text("Log some episodes to see insights.")
                     )
@@ -47,7 +51,7 @@ struct InsightsView: View {
                     // Trend averages card
                     TrendsCardView(
                         currentEpisodes: filteredEpisodes,
-                        previousEpisodes: viewModel.episodesInPreviousRange(from: episodes),
+                        allTimeEpisodes: episodes,
                         range: viewModel.selectedRange)
                         .frame(maxWidth: 400)
                     
@@ -67,19 +71,31 @@ struct InsightsView: View {
                         .frame(maxWidth: 400)
                     
                     // Sleep insights
-                    SleepInsightCardView(episodes: filteredEpisodes, range: viewModel.selectedRange)
+                    SleepInsightCardView(
+                        episodes: filteredEpisodes,
+                        range: viewModel.selectedRange
+                    )
                         .frame(maxWidth: 400)
                     
                     // Heart rate variability insights
-                    HRVInsightCardView(episodes: filteredEpisodes, range: viewModel.selectedRange)
+                    HRVInsightCardView(
+                        episodes: filteredEpisodes,
+                        range: viewModel.selectedRange
+                    )
                         .frame(maxWidth: 400)
                     
                     // Activity insights
-                    ActivityInsightCardView(episodes: filteredEpisodes, range: viewModel.selectedRange)
+                    ActivityInsightCardView(
+                        episodes: filteredEpisodes,
+                        range: viewModel.selectedRange
+                    )
                         .frame(maxWidth: 400)
                     
                     // Dietary insights
-                    DietaryInsightCardView(episodes: filteredEpisodes, range: viewModel.selectedRange)
+                    DietaryInsightCardView(
+                        episodes: filteredEpisodes,
+                        range: viewModel.selectedRange
+                    )
                         .frame(maxWidth: 400)
                 }
             }

@@ -36,9 +36,9 @@ struct SleepInsightCardView: View {
 
     var body: some View {
         insightCard(
-            title:   "Sleep & Episodes",
+            title:   "Sleep & episodes",
             icon:    "moon.zzz.fill",
-            caption: "Hours of sleep the night before each episode."
+            caption: "Sleep duration on the night before each episode."
         ) {
             if isLoading {
                 ProgressView().frame(maxWidth: .infinity)
@@ -69,7 +69,8 @@ struct SleepInsightCardView: View {
                 if let r {
                     Text(correlationSummary(r: r, healthMetric: "sleep", symptom: "intensity"))
                         .font(.caption).foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .center)
+                        .multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
         }

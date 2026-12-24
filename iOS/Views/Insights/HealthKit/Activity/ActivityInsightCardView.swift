@@ -21,9 +21,9 @@ struct ActivityInsightCardView: View {
 
     var body: some View {
         insightCard(
-            title:   "Activity & Episodes",
+            title:   "Activity & episodes",
             icon:    "figure.run",
-            caption: "Active calories burned on episode days."
+            caption: "Active calories burned on the day of each episode."
         ) {
             if isLoading {
                 ProgressView().frame(maxWidth: .infinity)
@@ -54,7 +54,8 @@ struct ActivityInsightCardView: View {
                 if let r {
                     Text(correlationSummary(r: r, healthMetric: "activity", symptom: "intensity"))
                         .font(.caption).foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .center)
+                        .multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
         }

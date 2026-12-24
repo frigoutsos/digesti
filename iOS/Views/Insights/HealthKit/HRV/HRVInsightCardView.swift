@@ -21,9 +21,9 @@ struct HRVInsightCardView: View {
 
     var body: some View {
         insightCard(
-            title: "HRV & Episodes",
+            title: "HRV & episodes",
             icon: "waveform.path.ecg",
-            caption: "Heart rate variability (SDNN) on episode days. Lower HRV often reflects stress."
+            caption: "Heart rate variability (SDNN) on the day of each episode; lower values can be associated with stress."
         ) {
             if isLoading {
                 ProgressView().frame(maxWidth: .infinity)
@@ -54,7 +54,8 @@ struct HRVInsightCardView: View {
                 if let r {
                     Text(correlationSummary(r: r, healthMetric: "HRV", symptom: "intensity"))
                         .font(.caption).foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .center)
+                        .multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
         }

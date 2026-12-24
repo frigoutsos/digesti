@@ -31,9 +31,9 @@ struct WorstOffendersCardView: View {
     
     var body: some View {
         insightCard(
-            title: "Worst Offenders",
+            title: "Worst offenders",
             icon: "exclamationmark.triangle.fill",
-            caption: "The food most associated with each symptom, based on meals within 48 hours before episodes."
+            caption: "The food most associated with each symptom, based on meals logged within 48 hours before an episode."
         ) {
             if impacts.isEmpty {
                 emptyState("Not enough data yet. Verify that Health access is granted in Settings.")

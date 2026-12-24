@@ -2,22 +2,26 @@
 //  TrendsCardView.swift
 //
 //  Displays average symptom scores for the selected time window, with
-//  trend arrows comparing to the previous equal window.
+//  trend arrows comparing to all-time averages.
 //
 import SwiftUI
 
 struct TrendsCardView: View {
     let currentEpisodes: [Episode]
-    let previousEpisodes: [Episode]
+    let allTimeEpisodes: [Episode]
     let range: InsightsRange
 
     private var current: SymptomAverages? { computeAverages(for: currentEpisodes) }
-    private var previous: SymptomAverages? { computeAverages(for: previousEpisodes) }
+    private var allTime: SymptomAverages? { computeAverages(for: allTimeEpisodes) }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             Label("Averages (\(range.rawValue))", systemImage: "chart.line.uptrend.xyaxis")
                 .font(.headline)
+                .foregroundStyle(.secondary)
+
+            Text("Arrows compare this range with all-time averages.")
+                .font(.caption)
                 .foregroundStyle(.secondary)
 
             HStack(alignment: .firstTextBaseline, spacing: 6) {
@@ -36,34 +40,34 @@ struct TrendsCardView: View {
                         icon: "speedometer",
                         label: "Intensity",
                         value: avg.intensity,
-                        prevVal: previous?.intensity
+                        baselineValue: allTime?.intensity
                     )
                     metricRow(
                         icon: "figure.mind.and.body",
                         label: "Stress",
                         value: avg.stress,
-                        prevVal: previous?.stress
+                        baselineValue: allTime?.stress
                     )
                     metricRow(
                         icon: "toilet.fill",
                         label: "Consistency",
                         value: avg.stoolConsistency,
                         scaleMaximum: 7,
-                        prevVal: previous?.stoolConsistency
+                        baselineValue: allTime?.stoolConsistency
                     )
                     metricRow(
                         icon: "exclamationmark.circle",
                         label: "Urgency",
                         value: avg.stoolUrgency,
-                        prevVal: previous?.stoolUrgency
+                        baselineValue: allTime?.stoolUrgency
                     )
                     metricRow(
                         icon: "figure.run",
                         label: "Effort",
                         value: avg.stoolEffort,
-                        prevVal: previous?.stoolEffort
+                        baselineValue: allTime?.stoolEffort
                     )
-                    bloatingRow(rate: avg.bloatingRate, prevRate: previous?.bloatingRate)
+                    bloatingRow(rate: avg.bloatingRate, baselineRate: allTime?.bloatingRate)
                 }
             }
         }
@@ -78,7 +82,7 @@ struct TrendsCardView: View {
         label: String,
         value: Double,
         scaleMaximum: Int = 5,
-        prevVal: Double?
+        baselineValue: Double?
     ) -> some View {
         HStack(spacing: 8) {
             Image(systemName: icon)
@@ -93,15 +97,15 @@ struct TrendsCardView: View {
             Text(String(format: "%.1f/%d", value, scaleMaximum))
                 .foregroundStyle(.secondary)
 
-            if let prev = prevVal {
-                trendArrow(current: value, previous: prev)
+            if let baselineValue {
+                trendArrow(current: value, baseline: baselineValue)
             }
         }
         .font(.subheadline)
     }
 
     @ViewBuilder
-    private func bloatingRow(rate: Double, prevRate: Double?) -> some View {
+    private func bloatingRow(rate: Double, baselineRate: Double?) -> some View {
         HStack(spacing: 8) {
             Image(systemName: "balloon.fill")
                 .foregroundStyle(.accent)
@@ -115,8 +119,8 @@ struct TrendsCardView: View {
             Text(String(format: "%.0f%%", rate * 100))
                 .foregroundStyle(.secondary)
 
-            if let prev = prevRate {
-                trendArrow(current: rate, previous: prev, lowerIsBetter: true)
+            if let baselineRate {
+                trendArrow(current: rate, baseline: baselineRate, lowerIsBetter: true)
             }
         }
         .font(.subheadline)
@@ -127,10 +131,10 @@ struct TrendsCardView: View {
     @ViewBuilder
     private func trendArrow(
         current: Double,
-        previous: Double,
+        baseline: Double,
         lowerIsBetter: Bool = true
     ) -> some View {
-        let delta = current - previous
+        let delta = current - baseline
         let threshold = 0.25  // ignore tiny differences
 
         if abs(delta) < threshold {

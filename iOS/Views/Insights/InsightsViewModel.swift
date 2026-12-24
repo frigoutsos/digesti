@@ -19,13 +19,6 @@ class InsightsViewModel {
         return episodes.filter { $0.onset >= cutoff }
     }
 
-    // Episodes in the previous equal window, used for trend arrows
-    func episodesInPreviousRange(from episodes: [Episode]) -> [Episode] {
-        guard let cutoff = selectedRange.cutoff,
-              let prevCutoff = selectedRange.previousCutoff else { return [] }
-        return episodes.filter { $0.onset >= prevCutoff && $0.onset < cutoff }
-    }
-
     // Meals that fall within the selected time window
     func mealsInRange(from meals: [Meal]) -> [Meal] {
         guard let cutoff = selectedRange.cutoff else { return meals }
@@ -37,7 +30,7 @@ class InsightsViewModel {
 enum InsightsRange: String, CaseIterable, Identifiable {
     case thirtyDays = "30d"
     case ninetyDays = "90d"
-    case allTime = "All Time"
+    case allTime = "All time"
 
     var id: Self { self }
 
@@ -46,15 +39,6 @@ enum InsightsRange: String, CaseIterable, Identifiable {
         switch self {
         case .thirtyDays: return Calendar.current.date(byAdding: .day, value: -30, to: Date())
         case .ninetyDays: return Calendar.current.date(byAdding: .day, value: -90, to: Date())
-        case .allTime: return nil
-        }
-    }
-
-    // The equivalent window before the current one, used for trend comparisons
-    var previousCutoff: Date? {
-        switch self {
-        case .thirtyDays: return Calendar.current.date(byAdding: .day, value: -60, to: Date())
-        case .ninetyDays: return Calendar.current.date(byAdding: .day, value: -180, to: Date())
         case .allTime: return nil
         }
     }

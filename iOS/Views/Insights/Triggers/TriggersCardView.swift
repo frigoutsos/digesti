@@ -21,7 +21,7 @@ struct TriggersCardView: View {
         insightCard(
             title: "Trigger foods",
             icon: "fork.knife.circle.fill",
-            caption: "Foods eaten within 48h before an episode, ranked by symptom impact."
+            caption: "Foods logged within 48 hours before an episode, ranked by symptom impact."
         ) {
             if impacts.isEmpty {
                 emptyState("Not enough data yet. Log meals before episodes to see trigger analysis.")

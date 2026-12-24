@@ -16,9 +16,9 @@ struct StressCorrelationCardView: View {
     
     var body: some View {
         insightCard(
-            title: "Stress vs Symptoms (\(range.rawValue))",
+            title: "Stress vs symptoms (\(range.rawValue))",
             icon: "brain.head.profile",
-            caption: "Each dot is one episode. The trend line shows the overall relationship."
+            caption: "Each dot represents one episode; the line shows the overall relationship."
         ) {
             // Symptom picker
             Picker("Symptom", selection: $viewModel.selectedSymptom) {
@@ -71,7 +71,8 @@ struct StressCorrelationCardView: View {
                     Text(viewModel.getCorrelationLabel(from: viewModel.getPoints(from: episodes)))
                         .font(.caption)
                         .foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .center)
+                        .multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
         }
