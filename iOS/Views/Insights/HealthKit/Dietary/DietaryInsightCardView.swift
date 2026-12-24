@@ -47,8 +47,9 @@ struct DietaryInsightCardView: View {
             let onsetDay = cal.startOfDay(for: episode.onset)
             let candidate = samples.filter { s in
                 let sDay = cal.startOfDay(for: s.date)
-                return sDay <= onsetDay &&
-                       episode.onset.timeIntervalSince(s.date) <= 24 * 3600
+                let elapsed = episode.onset.timeIntervalSince(s.date)
+                return sDay <= onsetDay && elapsed >= 0 &&
+                       elapsed <= 48 * 3600
             }.max(by: { $0.date < $1.date })
             if let s = candidate {
                 result.append(HealthEpisodePair(episode: episode, healthValue: value(for: s)))

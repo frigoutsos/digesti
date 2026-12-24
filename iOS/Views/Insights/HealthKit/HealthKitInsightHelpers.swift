@@ -18,7 +18,7 @@ func pairSamples<T>(
     samples:  [T],
     date:     KeyPath<T, Date>,
     value:    KeyPath<T, Double>,
-    windowHours: Double = 24   // how far before onset to look
+    windowHours: Double = 48   // how far before onset to look
 ) -> [HealthEpisodePair] {
     var pairs: [HealthEpisodePair] = []
     let window = windowHours * 3600
@@ -29,8 +29,8 @@ func pairSamples<T>(
         // Find the sample whose day is closest before onset
         let candidate = samples.filter { s in
             let sDay = cal.startOfDay(for: s[keyPath: date])
-            return sDay <= onsetDay &&
-                   episode.onset.timeIntervalSince(s[keyPath: date]) <= window
+            let elapsed = episode.onset.timeIntervalSince(s[keyPath: date])
+            return sDay <= onsetDay && elapsed >= 0 && elapsed <= window
         }.max(by: { $0[keyPath: date] < $1[keyPath: date] })
 
         if let s = candidate {

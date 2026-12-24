@@ -13,8 +13,23 @@ struct SleepInsightCardView: View {
     @State private var isLoading = true
 
     private var pairs: [HealthEpisodePair] {
-        pairSamples(episodes: episodes, samples: samples,
-                    date: \.date, value: \.hours)
+        let calendar = Calendar.current
+        var result: [HealthEpisodePair] = []
+
+        for episode in episodes {
+            guard let previousNight = calendar.date(
+                byAdding: .day,
+                value: -1,
+                to: calendar.startOfDay(for: episode.onset)
+            ) else { continue }
+
+            if let sample = samples.first(where: {
+                calendar.startOfDay(for: $0.date) == previousNight
+            }) {
+                result.append(HealthEpisodePair(episode: episode, healthValue: sample.hours))
+            }
+        }
+        return result
     }
 
     private var r: Double? { pearson(pairs: pairs, symptom: \.intensity) }

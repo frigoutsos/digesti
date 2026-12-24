@@ -169,6 +169,13 @@ final class HealthKitService: ObservableObject {
         let (cal, carb, fib, fat_, pro, caf, sod, sug) = await (calories, carbs, fiber, fat, protein, caffeine, sodium, sugar)
 
         let allDays = Set(cal.keys)
+            .union(carb.keys)
+            .union(fib.keys)
+            .union(fat_.keys)
+            .union(pro.keys)
+            .union(caf.keys)
+            .union(sod.keys)
+            .union(sug.keys)
         return allDays.map { day in
             DietarySample(
                 date: day,
