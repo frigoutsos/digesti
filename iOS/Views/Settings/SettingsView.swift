@@ -43,6 +43,7 @@ struct SettingsView: View {
                     } label: {
                         Label("Bristol Stool Scale Reference Sheet", systemImage: "book.fill")
                     }
+                    .foregroundStyle(.primary)
                     .sheet(isPresented: $presentStoolSheet) {
                         NavigationStack {
                             VStack {
@@ -61,7 +62,6 @@ struct SettingsView: View {
                         }
                     }
                 }
-                .foregroundStyle(.primary)
                 
                 // Theme selection button
                 Section("Appearance") {
@@ -96,17 +96,23 @@ struct SettingsView: View {
                     .foregroundStyle(.primary)
                     .sheet(isPresented: $presentDisclaimer) {
                         NavigationStack {
-                            VStack {
-                                Text("Digesti is intended for personal health tracking and informational purposes only. It is not a medical device and does not provide medical advice, diagnosis, treatment recommendations, or clinical assessments.")
-                                
-                                Text("The app records, organizes, and presents information provided by users, and, where authorized, compatible data sources from Apple Health. Any patterns, trends, associations, or correlations displayed are based on the available recorded data and are intended solely to support personal awareness and understanding.")
-
-                                 Text("Correlations or patterns identified by the app do not establish causation, confirm food intolerance, identify medical conditions, or predict health outcomes. Results may be incomplete or inaccurate.")
-
-                                Text("The app is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional regarding medical concerns or changes to your health. Never disregard professional medical advice or delay seeking it because of information presented in this app.")
-
-                                Text("Use of Apple Health data is subject to the applicable permissions and Apple's terms and privacy policies.")
+                            ScrollView {
+                                VStack(alignment: .leading, spacing: 12) {
+                                    Text("Medical Disclaimer")
+                                        .font(.title2.bold())
+                                    
+                                    Text("Digesti is intended for personal health tracking and informational purposes only. It is not a medical device and does not provide medical advice, diagnosis, treatment recommendations, or clinical assessments.")
+                                    
+                                    Text("The app records, organizes, and presents information provided by users, and, where authorized, compatible data sources from Apple Health. Any patterns, trends, associations, or correlations displayed are based on the available recorded data and are intended solely to support personal awareness and understanding.")
+                                    
+                                    Text("Correlations or patterns identified by the app do not establish causation, confirm food intolerance, identify medical conditions, or predict health outcomes. Results may be incomplete or inaccurate.")
+                                    
+                                    Text("The app is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional regarding medical concerns or changes to your health. Never disregard professional medical advice or delay seeking it because of information presented in this app.")
+                                    
+                                    Text("Use of Apple Health data is subject to the applicable permissions and Apple's terms and privacy policies.")
+                                }
                             }
+                            .padding(12)
                             .navigationBarTitleDisplayMode(.inline)
                             .toolbar {
                                 ToolbarItem(placement: .topBarTrailing) {

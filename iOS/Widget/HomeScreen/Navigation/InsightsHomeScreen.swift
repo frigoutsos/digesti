@@ -29,25 +29,16 @@ struct InsightsHomeScreenProvider: TimelineProvider {
 struct InsightsHomeScreenEntryView: View {
     var body: some View {
         Button(intent: ViewInsightsIntent()) {
-            VStack(alignment: .leading, spacing: 0) {
-                Image(systemName: "lightbulb.fill")
-                    .font(.title3)
-                    .foregroundStyle(.accent)
-
-                Spacer()
-
-                Text("View Insights")
-                    .font(.headline)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .foregroundStyle(.accent)
-            }
-            .padding()
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .contentShape(Rectangle())
+            HomeScreenWidgetCard(
+                title: "View Insights",
+                category: "DISCOVER",
+                symbol: "lightbulb.fill",
+                tint: .purple
+            )
         }
         .buttonStyle(.plain)
         .containerBackground(for: .widget) {
-            Color.clear
+            Color.purple.opacity(0.10)
         }
     }
 }

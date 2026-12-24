@@ -29,25 +29,16 @@ struct EpisodeHistoryHomeScreenProvider: TimelineProvider {
 struct EpisodeHistoryHomeScreenEntryView: View {
     var body: some View {
         Button(intent: ViewEpisodeHistoryIntent()) {
-            VStack(alignment: .leading, spacing: 0) {
-                Image(systemName: "exclamationmark.arrow.trianglehead.counterclockwise.rotate.90")
-                    .font(.title3)
-                    .foregroundStyle(.accent)
-
-                Spacer()
-
-                Text("Episode History")
-                    .font(.headline)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .foregroundStyle(.accent)
-            }
-            .padding()
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .contentShape(Rectangle())
+            HomeScreenWidgetCard(
+                title: "Episode History",
+                category: "YOUR JOURNAL",
+                symbol: "exclamationmark.arrow.trianglehead.counterclockwise.rotate.90",
+                tint: .blue
+            )
         }
         .buttonStyle(.plain)
         .containerBackground(for: .widget) {
-            Color.clear
+            Color.blue.opacity(0.10)
         }
     }
 }

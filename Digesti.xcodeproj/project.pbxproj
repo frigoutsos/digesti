@@ -99,6 +99,11 @@
 				Widget/Controls/Navigation/EpisodeHistoryControl.swift,
 				Widget/Controls/Navigation/InsightsControl.swift,
 				Widget/Controls/Navigation/MealHistoryControl.swift,
+				Widget/HomeScreen/Logging/LogEpisodeHomeScreen.swift,
+				Widget/HomeScreen/Logging/LogMealHomeScreen.swift,
+				Widget/HomeScreen/Navigation/EpisodeHistoryHomeScreen.swift,
+				Widget/HomeScreen/Navigation/InsightsHomeScreen.swift,
+				Widget/HomeScreen/Navigation/MealHistoryHomeScreen.swift,
 				Widget/Info.plist,
 			);
 			target = 7D84A7932F8EA439008C8016 /* Digesti */;

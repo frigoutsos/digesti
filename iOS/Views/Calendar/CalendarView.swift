@@ -15,18 +15,19 @@ struct CalendarView: View {
     
     // State to keep track of index for days with potentially multiple episodes
     @State private var currentIndex = 0
-    
-    // Hacky state to allow re-selecting the current date
-    @State private var calendarID = UUID()
+    @State private var calendarSelectedDate: Date?
+
+    private var selectedDayEpisodes: [Episode] {
+        viewModel.selectedDayEpisodes
+    }
     
     var body: some View {
         VStack(spacing: 0) {
             // Display our calendar
             CalendarUIKitView(
-                selectedDate: $viewModel.selectedDate,
-                episodeDays: viewModel.episodeDays,
+                selectedDate: $calendarSelectedDate,
+                episodeDays: viewModel.episodeDays
             )
-            .id(calendarID)
             .fixedSize(horizontal: false, vertical: true)
             .foregroundStyle(.accent)
             .frame(maxWidth: 325)
@@ -36,55 +37,52 @@ struct CalendarView: View {
             Divider()
             
             // Prompt the user to select a date on the calendar to see an episode card
-            Text("Select a day to view an episode.")
+            Text("Select a marked day to view its episodes.")
                 .multilineTextAlignment(.center)
                 .foregroundStyle(Color.secondary)
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .navigationTitle("Calendar")
-        .onAppear{
-            viewModel.episodes = episodes
+        .onChange(of: episodes, initial: true) { _, updatedEpisodes in
+            viewModel.episodes = updatedEpisodes
+
+            if selectedDayEpisodes.isEmpty {
+                currentIndex = 0
+                if viewModel.showInfo {
+                    viewModel.showInfo = false
+                }
+            } else {
+                currentIndex = min(currentIndex, selectedDayEpisodes.count - 1)
+            }
         }
-        .onChange(of: episodes) {
-            viewModel.episodes = episodes
+        .onChange(of: calendarSelectedDate) { _, selectedDate in
+            guard let selectedDate else { return }
+            currentIndex = 0
+            viewModel.updateSelectedDate(selectedDate)
         }
-        .onChange(of: viewModel.selectedDate) {
-            viewModel.updateSelectedDate(viewModel.selectedDate)
+        .onChange(of: viewModel.showInfo) { _, isShowing in
+            guard !isShowing else { return }
+            calendarSelectedDate = nil
+            currentIndex = 0
         }
         // If the user clicks on a date, pop up a sheet with an episode card
         .sheet(isPresented: $viewModel.showInfo) {
             NavigationStack {
-                VStack {
-                    ScrollView {
+                VStack(spacing: 0) {
+                    if selectedDayEpisodes.indices.contains(currentIndex) {
                         EpisodeView(
-                            episodeToView: viewModel.selectedDayEpisodes[currentIndex]
+                            episodeToView: selectedDayEpisodes[currentIndex]
+                        )
+                    } else {
+                        ContentUnavailableView(
+                            "No Episodes",
+                            systemImage: "calendar",
+                            description: Text("There are no episodes for this day.")
                         )
                     }
-                    
-                    // Navigation butons to navigate multiple episodes on a day
-                    if (viewModel.selectedDayEpisodes.count > 1) {
-                        HStack {
-                            Button {
-                                currentIndex -= 1
-                            } label: {
-                                Image(systemName: "chevron.backward")
-                            }
-                            .padding(.horizontal)
-                            .buttonStyle(.bordered)
-                            .disabled(currentIndex == 0)
-                            
-                            Spacer()
-                            
-                            Button {
-                                currentIndex += 1
-                            } label: {
-                                Image(systemName: "chevron.forward")
-                            }
-                            .padding(.horizontal)
-                            .buttonStyle(.bordered)
-                            .disabled(currentIndex == viewModel.selectedDayEpisodes.count - 1)
-                        }
-                        .padding(.horizontal)
+
+                    if selectedDayEpisodes.count > 1 {
+                        episodeNavigation(count: selectedDayEpisodes.count)
                     }
                 }
                 .padding(.vertical)
@@ -94,17 +92,52 @@ struct CalendarView: View {
                     ToolbarItem(placement: .topBarTrailing) {
                         Button {
                             viewModel.showInfo = false
-                            currentIndex = 0
-                            // Just have the view model store a really really old date that hopefully no one will ever need to press
-                            viewModel.selectedDate = Date(timeIntervalSince1970: 0)
-                            calendarID = UUID()
                         } label: {
                             Image(systemName: "xmark")
                         }
+                        .accessibilityLabel("Close episodes")
                     }
                 }
             }
         }
         .background(Color(.systemGroupedBackground))
+    }
+
+    private func episodeNavigation(count: Int) -> some View {
+        HStack {
+            Button {
+                withAnimation {
+                    currentIndex -= 1
+                }
+            } label: {
+                Image(systemName: "chevron.backward")
+            }
+            .buttonStyle(.bordered)
+            .disabled(currentIndex == 0)
+            .accessibilityLabel("Previous episode")
+
+            Spacer()
+
+            Text("Episode \(currentIndex + 1) of \(count)")
+                .font(.subheadline.weight(.semibold).monospacedDigit())
+                .padding(.horizontal, 12)
+                .padding(.vertical, 8)
+                .background(.secondary.opacity(0.12), in: Capsule())
+                .accessibilityLabel("Episode \(currentIndex + 1) of \(count)")
+
+            Spacer()
+
+            Button {
+                withAnimation {
+                    currentIndex += 1
+                }
+            } label: {
+                Image(systemName: "chevron.forward")
+            }
+            .buttonStyle(.bordered)
+            .disabled(currentIndex == count - 1)
+            .accessibilityLabel("Next episode")
+        }
+        .padding(.horizontal)
     }
 }

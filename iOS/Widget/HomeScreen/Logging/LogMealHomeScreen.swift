@@ -29,25 +29,16 @@ struct LogMealHomeScreenProvider: TimelineProvider {
 struct LogMealHomeScreenEntryView: View {
     var body: some View {
         Button(intent: LogMealIntent()) {
-            VStack(alignment: .leading, spacing: 0) {
-                Image(systemName: "fork.knife")
-                    .font(.title3)
-                    .foregroundStyle(.accent)
-
-                Spacer()
-
-                Text("Log Meal")
-                    .font(.headline)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .foregroundStyle(.accent)
-            }
-            .padding()
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .contentShape(Rectangle())
+            HomeScreenWidgetCard(
+                title: "Log Meal",
+                category: "QUICK LOG",
+                symbol: "fork.knife",
+                tint: .green
+            )
         }
         .buttonStyle(.plain)
         .containerBackground(for: .widget) {
-            Color.clear
+            Color.green.opacity(0.10)
         }
     }
 }

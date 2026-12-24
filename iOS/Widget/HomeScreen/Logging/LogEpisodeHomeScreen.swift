@@ -29,25 +29,16 @@ struct LogEpisodeHomeScreenProvider: TimelineProvider {
 struct LogEpisodeHomeScreenEntryView: View {
     var body: some View {
         Button(intent: LogEpisodeIntent()) {
-            VStack(alignment: .leading, spacing: 0) {
-                Image(systemName: "bolt.fill")
-                    .font(.title3)
-                    .foregroundStyle(.accent)
-
-                Spacer()
-
-                Text("Log Episode")
-                    .font(.headline)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .foregroundStyle(.accent)
-            }
-            .padding()
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .contentShape(Rectangle())
+            HomeScreenWidgetCard(
+                title: "Log Episode",
+                category: "QUICK LOG",
+                symbol: "bolt.fill",
+                tint: .orange
+            )
         }
         .buttonStyle(.plain)
         .containerBackground(for: .widget) {
-            Color.clear
+            Color.orange.opacity(0.10)
         }
     }
 }

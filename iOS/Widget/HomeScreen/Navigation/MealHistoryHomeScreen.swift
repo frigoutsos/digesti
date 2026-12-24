@@ -29,25 +29,16 @@ struct MealHistoryHomeScreenProvider: TimelineProvider {
 struct MealHistoryHomeScreenEntryView: View {
     var body: some View {
         Button(intent: ViewMealHistoryIntent()) {
-            VStack(alignment: .leading, spacing: 0) {
-                Image(systemName: "checkmark.arrow.trianglehead.counterclockwise")
-                    .font(.title3)
-                    .foregroundStyle(.accent)
-
-                Spacer()
-
-                Text("Meal History")
-                    .font(.headline)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .foregroundStyle(.accent)
-            }
-            .padding()
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .contentShape(Rectangle())
+            HomeScreenWidgetCard(
+                title: "Meal History",
+                category: "YOUR JOURNAL",
+                symbol: "checkmark.arrow.trianglehead.counterclockwise",
+                tint: .teal
+            )
         }
         .buttonStyle(.plain)
         .containerBackground(for: .widget) {
-            Color.clear
+            Color.teal.opacity(0.10)
         }
     }
 }
