@@ -8,9 +8,6 @@ import SwiftData
 
 @Observable
 class SettingsViewModel {
-    // State to keep track of if the user is about to delete all app data
-    var showDeleteConfirmation = false
-
     // Function to clear the app's data
     func clearAllData(modelContext: ModelContext) {
         do {
@@ -22,10 +19,34 @@ class SettingsViewModel {
 
             try modelContext.save()
             print("All data cleared.")
-            
-            showDeleteConfirmation = false
         } catch {
             print("Failed to clear data: \(error)")
+        }
+    }
+
+    func clearEpisodes(modelContext: ModelContext) {
+        do {
+            let episodes = try modelContext.fetch(FetchDescriptor<Episode>())
+            for episode in episodes {
+                modelContext.delete(episode)
+            }
+            try modelContext.save()
+            print("Episode data cleared.")
+        } catch {
+            print("Failed to clear episode data: \(error)")
+        }
+    }
+
+    func clearMeals(modelContext: ModelContext) {
+        do {
+            let meals = try modelContext.fetch(FetchDescriptor<Meal>())
+            for meal in meals {
+                modelContext.delete(meal)
+            }
+            try modelContext.save()
+            print("Meal data cleared.")
+        } catch {
+            print("Failed to clear meal data: \(error)")
         }
     }
 }

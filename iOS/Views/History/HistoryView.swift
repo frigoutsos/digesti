@@ -6,6 +6,7 @@
 
 import SwiftUI
 import SwiftData
+import UniformTypeIdentifiers
 
 struct HistoryView: View {
     // Access the configured model context
@@ -22,21 +23,17 @@ struct HistoryView: View {
     
     // Track our navigation manager component
     @Bindable var navigationManager: NavigationManager
+    @State private var showingCSVImporter = false
+    @State private var showingCSVExporter = false
+    @State private var exportDocument: HistoryCSVDocument?
+    @State private var exportFilename = "Digesti-History"
+    @State private var showingHistoryAlert = false
+    @State private var historyAlertTitle = ""
+    @State private var historyAlertMessage = ""
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 0) {
-                historyHeader
-
-                Picker("History Type", selection: $navigationManager.activeHistory) {
-                    ForEach(NavigationManager.HistoryType.allCases) { type in
-                        Text(type.rawValue).tag(type)
-                    }
-                }
-                .pickerStyle(.segmented)
-                .padding(.horizontal)
-                .padding(.bottom, 8)
-
+            Group {
                 switch navigationManager.activeHistory {
                 case .episode:
                     episodeView
@@ -49,17 +46,66 @@ struct HistoryView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .background(Color(.systemGroupedBackground))
             .navigationTitle("History")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        Button {
+                            showingCSVImporter = true
+                        } label: {
+                            Label("Import CSV", systemImage: "square.and.arrow.down")
+                        }
+
+                        Button {
+                            prepareEpisodeExport()
+                        } label: {
+                            Label("Export Episodes CSV", systemImage: "square.and.arrow.up")
+                        }
+
+                        Button {
+                            prepareMealExport()
+                        } label: {
+                            Label("Export Meals CSV", systemImage: "square.and.arrow.up")
+                        }
+                    } label: {
+                        Image(systemName: "square.and.arrow.up.on.square")
+                    }
+                    .accessibilityLabel("Import or export CSV")
+                }
+            }
+            .fileImporter(
+                isPresented: $showingCSVImporter,
+                allowedContentTypes: [.commaSeparatedText]
+            ) { result in
+                importCSV(result)
+            }
+            .fileExporter(
+                isPresented: $showingCSVExporter,
+                document: exportDocument,
+                contentType: .commaSeparatedText,
+                defaultFilename: exportFilename
+            ) { result in
+                if case .failure(let error) = result {
+                    guard !isCancellation(error) else { return }
+                    presentHistoryAlert(
+                        title: "Unable to Export History",
+                        message: error.localizedDescription
+                    )
+                }
+            }
+            .alert(historyAlertTitle, isPresented: $showingHistoryAlert) {
+                Button("OK", role: .cancel) {}
+            } message: {
+                Text(historyAlertMessage)
+            }
         }
     }
 
     private var historyHeader: some View {
         let isShowingEpisodes = navigationManager.activeHistory != .meal
         let totalCount = isShowingEpisodes ? episodes.count : meals.count
-        let calendar = Calendar.current
-        let todayCount = isShowingEpisodes
-            ? episodes.filter { calendar.isDateInToday($0.onset) }.count
-            : meals.filter { calendar.isDateInToday($0.date) }.count
         let itemName = isShowingEpisodes ? "episodes" : "meals"
+        let lastEntryDate = isShowingEpisodes ? episodes.first?.onset : meals.first?.date
+        let lastEntryTitle = isShowingEpisodes ? "last episode" : "last meal"
 
         return VStack(alignment: .leading, spacing: 14) {
             VStack(alignment: .leading, spacing: 4) {
@@ -72,16 +118,36 @@ struct HistoryView: View {
             }
 
             HStack(spacing: 12) {
-                historyStat(value: totalCount, title: "Total \(itemName)", icon: "clock")
-                historyStat(value: todayCount, title: "Today", icon: "sun.max")
+                historyStat(value: "\(totalCount)", title: "Total \(itemName)", icon: "clock")
+                historyStat(
+                    value: timeSince(lastEntryDate),
+                    title: "Since \(lastEntryTitle)",
+                    icon: "timer"
+                )
             }
         }
-        .padding(.horizontal)
-        .padding(.top, 12)
-        .padding(.bottom, 12)
+        .padding(.horizontal, 8)
+        .padding(.vertical, 8)
     }
 
-    private func historyStat(value: Int, title: String, icon: String) -> some View {
+    private func timeSince(_ date: Date?) -> String {
+        guard let date else { return "—" }
+
+        let seconds = max(0, Int(Date.now.timeIntervalSince(date)))
+        let days = seconds / 86_400
+        let hours = (seconds % 86_400) / 3_600
+        let minutes = (seconds % 3_600) / 60
+
+        if days > 0 {
+            return "\(days)d \(hours)h"
+        }
+        if hours > 0 {
+            return "\(hours)h \(minutes)m"
+        }
+        return "\(minutes)m"
+    }
+
+    private func historyStat(value: String, title: String, icon: String) -> some View {
         HStack(spacing: 10) {
             Image(systemName: icon)
                 .font(.subheadline.weight(.semibold))
@@ -90,9 +156,10 @@ struct HistoryView: View {
                 .background(Color.accentColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 11))
 
             VStack(alignment: .leading, spacing: 2) {
-                Text("\(value)")
+                Text(value)
                     .font(.headline)
-                    .contentTransition(.numericText())
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
                 Text(title)
                     .font(.caption)
                     .foregroundStyle(.secondary)
@@ -108,6 +175,16 @@ struct HistoryView: View {
 
     private var episodeView: some View {
         List {
+            historyHeader
+                .listRowInsets(EdgeInsets())
+                .listRowBackground(Color.clear)
+                .listRowSeparator(.hidden)
+
+            historySelector
+                .listRowInsets(EdgeInsets(top: 0, leading: 10, bottom: 8, trailing: 10))
+                .listRowBackground(Color.clear)
+                .listRowSeparator(.hidden)
+
             let filteredEpisodes = viewModel.filteredEpisodes(from: episodes)
             let isSearching = !viewModel.searchText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             let episodesByDay = Dictionary(grouping: filteredEpisodes) {
@@ -148,7 +225,7 @@ struct HistoryView: View {
                                 EpisodeHistoryRow(episode: episode)
                             }
                             .buttonStyle(.plain)
-                            .listRowInsets(EdgeInsets(top: 5, leading: 16, bottom: 5, trailing: 16))
+                            .listRowInsets(EdgeInsets(top: 5, leading: 10, bottom: 5, trailing: 10))
                             .listRowBackground(Color.clear)
                             .listRowSeparator(.hidden)
                         }
@@ -201,12 +278,169 @@ struct HistoryView: View {
         }
     }
 
+    private func prepareEpisodeExport() {
+        do {
+            exportDocument = try HistoryCSVDocument.exporting(episodes: episodes)
+            exportFilename = "Digesti-Episodes-\(shortDateTimeFilename())"
+            showingCSVExporter = true
+        } catch {
+            presentHistoryAlert(title: "Unable to Export Episodes", message: error.localizedDescription)
+        }
+    }
+
+    private func prepareMealExport() {
+        do {
+            exportDocument = try HistoryCSVDocument.exporting(meals: meals)
+            exportFilename = "Digesti-Meals-\(shortDateTimeFilename())"
+            showingCSVExporter = true
+        } catch {
+            presentHistoryAlert(title: "Unable to Export Meals", message: error.localizedDescription)
+        }
+    }
+
+    private func shortDateTimeFilename() -> String {
+        let formatter = DateFormatter()
+        formatter.dateStyle = .short
+        formatter.timeStyle = .short
+
+        return formatter.string(from: .now)
+            .components(separatedBy: CharacterSet.alphanumerics.inverted)
+            .filter { !$0.isEmpty }
+            .joined(separator: "-")
+    }
+
+    private func importCSV(_ result: Result<URL, Error>) {
+        switch result {
+        case .failure(let error):
+            guard !isCancellation(error) else { return }
+            presentHistoryAlert(title: "Unable to Import History", message: error.localizedDescription)
+        case .success(let url):
+            importCSV(from: url)
+        }
+    }
+
+    private func importCSV(from url: URL) {
+        let hasSecurityScope = url.startAccessingSecurityScopedResource()
+        defer {
+            if hasSecurityScope {
+                url.stopAccessingSecurityScopedResource()
+            }
+        }
+
+        do {
+            let data = try Data(contentsOf: url)
+            guard let csv = String(data: data, encoding: .utf8) else {
+                throw CocoaError(.fileReadInapplicableStringEncoding)
+            }
+
+            switch try HistoryCSVDocument.parse(csv) {
+            case .episodes(let records):
+                importEpisodes(records)
+            case .meals(let records):
+                importMeals(records)
+            }
+        } catch {
+            presentHistoryAlert(title: "Unable to Import History", message: error.localizedDescription)
+        }
+    }
+
+    private func importEpisodes(_ records: [EpisodeCSVRecord]) {
+        var knownRecords = episodes.map { EpisodeCSVRecord(episode: $0) }
+        let newRecords = records.filter { record in
+            guard !knownRecords.contains(where: { $0.isEquivalent(to: record) }) else {
+                return false
+            }
+            knownRecords.append(record)
+            return true
+        }
+        let newEpisodes = newRecords.map { $0.makeEpisode() }
+        for episode in newEpisodes {
+            modelContext.insert(episode)
+        }
+
+        do {
+            try modelContext.save()
+        } catch {
+            for episode in newEpisodes {
+                modelContext.delete(episode)
+            }
+            presentHistoryAlert(title: "Unable to Import History", message: error.localizedDescription)
+            return
+        }
+
+        presentImportResult(
+            importedCount: newRecords.count,
+            skippedCount: records.count - newRecords.count,
+            itemName: "episode"
+        )
+    }
+
+    private func importMeals(_ records: [MealCSVRecord]) {
+        var knownRecords = meals.map { MealCSVRecord(meal: $0) }
+        let newRecords = records.filter { record in
+            guard !knownRecords.contains(where: { $0.isEquivalent(to: record) }) else {
+                return false
+            }
+            knownRecords.append(record)
+            return true
+        }
+        let newMeals = newRecords.map { $0.makeMeal() }
+        for meal in newMeals {
+            modelContext.insert(meal)
+        }
+
+        do {
+            try modelContext.save()
+        } catch {
+            for meal in newMeals {
+                modelContext.delete(meal)
+            }
+            presentHistoryAlert(title: "Unable to Import History", message: error.localizedDescription)
+            return
+        }
+
+        presentImportResult(
+            importedCount: newRecords.count,
+            skippedCount: records.count - newRecords.count,
+            itemName: "meal"
+        )
+    }
+
+    private func presentImportResult(importedCount: Int, skippedCount: Int, itemName: String) {
+        let importedLabel = "\(itemName)\(importedCount == 1 ? "" : "s")"
+        let skippedLabel = "\(itemName)\(skippedCount == 1 ? "" : "s")"
+        let message = skippedCount > 0
+            ? "Imported \(importedCount) \(importedLabel). Skipped \(skippedCount) duplicate \(skippedLabel)."
+            : "Imported \(importedCount) \(importedLabel)."
+        presentHistoryAlert(title: "Import Complete", message: message)
+    }
+
+    private func presentHistoryAlert(title: String, message: String) {
+        historyAlertTitle = title
+        historyAlertMessage = message
+        showingHistoryAlert = true
+    }
+
+    private func isCancellation(_ error: Error) -> Bool {
+        error is CancellationError || (error as? CocoaError)?.code == .userCancelled
+    }
+
     private func episodeSheet(for episode: Episode) -> some View {
         EpisodeHistorySheet(episode: episode)
     }
 
     private var mealView: some View {
         List {
+            historyHeader
+                .listRowInsets(EdgeInsets())
+                .listRowBackground(Color.clear)
+                .listRowSeparator(.hidden)
+
+            historySelector
+                .listRowInsets(EdgeInsets(top: 0, leading: 10, bottom: 8, trailing: 10))
+                .listRowBackground(Color.clear)
+                .listRowSeparator(.hidden)
+
             let filteredMeals = viewModel.filteredMeals(from: meals)
             let isSearching = !viewModel.searchText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             let mealsByDay = Dictionary(grouping: filteredMeals) {
@@ -247,7 +481,7 @@ struct HistoryView: View {
                                 MealHistoryRow(meal: meal)
                             }
                             .buttonStyle(.plain)
-                            .listRowInsets(EdgeInsets(top: 5, leading: 16, bottom: 5, trailing: 16))
+                            .listRowInsets(EdgeInsets(top: 5, leading: 10, bottom: 5, trailing: 10))
                             .listRowBackground(Color.clear)
                             .listRowSeparator(.hidden)
                         }
@@ -267,6 +501,15 @@ struct HistoryView: View {
         .sheet(item: $viewModel.selectedMeal) { meal in
             MealEditorSheet(meal: meal)
         }
+    }
+
+    private var historySelector: some View {
+        Picker("History Type", selection: $navigationManager.activeHistory) {
+            ForEach(NavigationManager.HistoryType.allCases) { type in
+                Text(type.rawValue).tag(type)
+            }
+        }
+        .pickerStyle(.segmented)
     }
 }
 

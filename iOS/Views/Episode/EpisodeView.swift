@@ -9,27 +9,18 @@ struct EpisodeView: View {
     let episodeToView: Episode
 
     var body: some View {
-        VStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    
-                    EpisodeTimingCard(episodeToView: episodeToView)
-                        .background(.accent.opacity(0.15))
-                        .clipShape(RoundedRectangle(cornerRadius: 16))
-                    
-                    EpisodeSymptomsCard(episodeToView: episodeToView)
-                        .background(.accent.opacity(0.15))
-                        .clipShape(RoundedRectangle(cornerRadius: 16))
-                   
-                   EpisodeStoolCard(episodeToView: episodeToView)
-                       .background(.accent.opacity(0.15))
-                       .clipShape(RoundedRectangle(cornerRadius: 16))
-
-                }
-                .frame(maxWidth: .infinity)
-                .clipShape(RoundedRectangle(cornerRadius: 16))
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                EpisodeTimingCard(episodeToView: episodeToView)
+                EpisodeSymptomsCard(episodeToView: episodeToView)
+                EpisodeStoolCard(episodeToView: episodeToView)
             }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
+            .frame(maxWidth: 560)
+            .frame(maxWidth: .infinity)
         }
-        .padding()
+        .scrollIndicators(.hidden)
+        .background(Color(.systemGroupedBackground))
     }
 }

@@ -9,76 +9,29 @@ struct EpisodeSymptomsCard: View {
     let episodeToView: Episode
     
     var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            Text("Symptoms")
-                .font(.title2)
-                .fontWeight(.semibold)
-            
-            // Intensity info
-            HStack(alignment: .top, spacing: 8) {
-                Image(systemName: "speedometer")
-                    .foregroundStyle(.secondary)
-                    .frame(width: 16, alignment: .center)
-                
-                Text("Intensity:")
-                    .fontWeight(.semibold)
-                
-                Text(getEmoji(for: episodeToView.intensity))
-            }
-            .font(.subheadline)
-            
-            HStack(spacing: 8) {
-                ProgressView(value: (Double(episodeToView.intensity) / 5.0))
-                    .padding(.horizontal)
-                    .tint(getColor(for: episodeToView.intensity))
-                
-                Spacer()
-                
-                Text("\(episodeToView.intensity)/5")
-                    .foregroundStyle(.secondary)
-            }
-            .font(.subheadline)
-            
-            // Intensity info
-            HStack(alignment: .top, spacing: 8) {
-                Image(systemName: "figure.mind.and.body")
-                    .foregroundStyle(.secondary)
-                    .frame(width: 16, alignment: .center)
-                
-                Text("Stress:")
-                    .fontWeight(.semibold)
-                
-                Text(getEmoji(for: episodeToView.stress))
-            }
-            .font(.subheadline)
-            
-            HStack(spacing: 8) {
-                ProgressView(value: (Double(episodeToView.stress) / 5.0))
-                    .padding(.horizontal)
-                    .tint(getColor(for: episodeToView.stress))
+        episodeInfoCard(title: "Symptoms", icon: "heart.text.square") {
+            episodeScaleRow(
+                title: "Intensity",
+                icon: "speedometer",
+                value: episodeToView.intensity
+            )
 
-                Spacer()
-                
-                Text("\(episodeToView.stress)/5")
-                    .foregroundStyle(.secondary)
-            }
-            .font(.subheadline)
-            
-            // Bloating status
-            HStack(alignment: .top, spacing: 8) {
-                Image(systemName: "balloon.fill")
-                    .foregroundStyle(.secondary)
-                    .frame(width: 16, alignment: .center)
-                
-                Text("Bloating:")
-                    .fontWeight(.semibold)
-                
-                Text((episodeToView.bloating ? "Yes" : "No"))
-                    .foregroundStyle(.secondary)
-            }
-            .font(.subheadline)
+            Divider()
+
+            episodeScaleRow(
+                title: "Stress",
+                icon: "brain.head.profile",
+                value: episodeToView.stress
+            )
+
+            Divider()
+
+            episodeValueRow(
+                title: "Bloating",
+                icon: "balloon.fill",
+                value: episodeToView.bloating ? "Yes" : "No",
+                tint: episodeToView.bloating ? .orange : .green
+            )
         }
-        .padding()
-        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }

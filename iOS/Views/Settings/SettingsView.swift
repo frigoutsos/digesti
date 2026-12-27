@@ -18,6 +18,9 @@ struct SettingsView: View {
     
     // State to keep track if the user is viewing the medical disclaimer
     @State private var presentDisclaimer: Bool = false
+    @State private var showingClearAllConfirmation = false
+    @State private var showingClearEpisodesConfirmation = false
+    @State private var showingClearMealsConfirmation = false
     
     // Allow the user to click cancel and dismiss the Bristol Stool chart
     @Environment(\.dismiss) private var dismiss
@@ -78,12 +81,35 @@ struct SettingsView: View {
 
                 // Data management button
                 Section("Data") {
-                    Button(role: .destructive) {
-                        viewModel.showDeleteConfirmation = true
-                    } label: {
-                        Label("Clear All Data", systemImage: "trash.fill")
+                    clearDataButton(
+                        title: "Clear Episodes",
+                        icon: "waveform.path.ecg",
+                        confirmationTitle: "Clear Episode Data?",
+                        message: "This will permanently delete all episode data. Meal data will be kept.",
+                        isPresented: $showingClearEpisodesConfirmation
+                    ) {
+                        viewModel.clearEpisodes(modelContext: modelContext)
                     }
-                    .foregroundStyle(.primary)
+
+                    clearDataButton(
+                        title: "Clear Meals",
+                        icon: "fork.knife",
+                        confirmationTitle: "Clear Meal Data?",
+                        message: "This will permanently delete all meal data. Episode data will be kept.",
+                        isPresented: $showingClearMealsConfirmation
+                    ) {
+                        viewModel.clearMeals(modelContext: modelContext)
+                    }
+
+                    clearDataButton(
+                        title: "Clear All Data",
+                        icon: "trash.fill",
+                        confirmationTitle: "Clear All Data?",
+                        message: "This will permanently delete all Episode and Meal data.",
+                        isPresented: $showingClearAllConfirmation
+                    ) {
+                        viewModel.clearAllData(modelContext: modelContext)
+                    }
                 }
                 
                 // Medical Information
@@ -160,16 +186,32 @@ struct SettingsView: View {
                 .listRowBackground(Color.clear)
             }
             .navigationTitle("Settings")
-            .alert("Delete All Data?", isPresented: $viewModel.showDeleteConfirmation) {
-                Button("Cancel", role: .cancel) { }
-                    .foregroundStyle(.primary)
+        }
+    }
 
-                Button("Delete", role: .destructive) {
-                    viewModel.clearAllData(modelContext: modelContext)
-                }
-            } message: {
-                Text("This will permanently delete all Episode and Meal data.")
-            }
+    private func clearDataButton(
+        title: String,
+        icon: String,
+        confirmationTitle: String,
+        message: String,
+        isPresented: Binding<Bool>,
+        action: @escaping () -> Void
+    ) -> some View {
+        Button(role: .destructive, action: {
+            isPresented.wrappedValue = true
+        }) {
+            Label(title, systemImage: icon)
+        }
+        .foregroundStyle(.primary)
+        .confirmationDialog(
+            confirmationTitle,
+            isPresented: isPresented,
+            titleVisibility: .visible
+        ) {
+            Button("Cancel", role: .cancel) {}
+            Button("Clear", role: .destructive, action: action)
+        } message: {
+            Text(message)
         }
     }
 }

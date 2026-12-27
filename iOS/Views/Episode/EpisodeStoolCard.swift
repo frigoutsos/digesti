@@ -9,76 +9,47 @@ struct EpisodeStoolCard: View {
     let episodeToView: Episode
     
     var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            Text("Stool")
-                .font(.title2)
-                .fontWeight(.semibold)
-            
-            // Stool consistency info
-            HStack(alignment: .top, spacing: 8) {
-                Image(systemName: "toilet.fill")
-                    .foregroundStyle(.secondary)
-                    .frame(width: 16, alignment: .center)
-                
-                Text("Bristol Stool Type:")
-                    .fontWeight(.semibold)
-                
-                Text("\(episodeToView.stoolConsistency) (\(episodeToView.bristolType.description))")
-                    .foregroundStyle(.secondary)
-            }
-            .font(.subheadline)
-            
-            // Stool urgency info
-            HStack(alignment: .top, spacing: 8) {
-                Image(systemName: "exclamationmark.circle")
-                    .foregroundStyle(.secondary)
-                    .frame(width: 16, alignment: .center)
-                
-                Text("Urgency:")
-                    .fontWeight(.semibold)
-                
-                Text(getEmoji(for: episodeToView.stoolUrgency))
-            }
-            .font(.subheadline)
-            
-            HStack(spacing: 8) {
-                ProgressView(value: (Double(episodeToView.stoolUrgency) / 5.0))
-                    .padding(.horizontal)
-                    .tint(getColor(for: episodeToView.stoolUrgency))
-                
+        episodeInfoCard(title: "Bowel movement", icon: "toilet.fill") {
+            HStack(spacing: 12) {
+                Text("\(episodeToView.stoolConsistency)")
+                    .font(.title3.weight(.bold).monospacedDigit())
+                    .foregroundStyle(.accent)
+                    .frame(width: 44, height: 44)
+                    .background(Color.accentColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 14))
+
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(episodeToView.bristolType.title)
+                        .font(.subheadline.weight(.semibold))
+                    Text(episodeToView.bristolType.description)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+
                 Spacer()
-                
-                Text("\(episodeToView.stoolUrgency)/5")
+
+                Text("Bristol")
+                    .font(.caption.weight(.medium))
                     .foregroundStyle(.secondary)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 6)
+                    .background(Color(.tertiarySystemGroupedBackground), in: Capsule())
             }
-            .font(.subheadline)
-            
-            // Stool effort info
-            HStack(alignment: .top, spacing: 8) {
-                Image(systemName: "figure.run")
-                    .foregroundStyle(.secondary)
-                    .frame(width: 16, alignment: .center)
-                
-                Text("Effort:")
-                    .fontWeight(.semibold)
-                
-                Text(getEmoji(for: episodeToView.stoolEffort))
-            }
-            .font(.subheadline)
-            
-            HStack(spacing: 8) {
-                ProgressView(value: (Double(episodeToView.stoolEffort) / 5.0))
-                    .padding(.horizontal)
-                    .tint(getColor(for: episodeToView.stoolEffort))
-                
-                Spacer()
-                
-                Text("\(episodeToView.stoolEffort)/5")
-                    .foregroundStyle(.secondary)
-            }
-            .font(.subheadline)
+
+            Divider()
+
+            episodeScaleRow(
+                title: "Urgency",
+                icon: "exclamationmark.circle",
+                value: episodeToView.stoolUrgency
+            )
+
+            Divider()
+
+            episodeScaleRow(
+                title: "Effort",
+                icon: "figure.run",
+                value: episodeToView.stoolEffort
+            )
         }
-        .padding()
-        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }

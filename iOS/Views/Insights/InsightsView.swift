@@ -15,9 +15,9 @@ struct InsightsView: View {
 
     // State to keep track of our ViewModel object
     @State private var viewModel = InsightsViewModel()
-    
-    // State to keep track of our HealthKit service object
-    @ObservedObject var healthService = HealthKitService.shared
+    @AppStorage("hasRequestedHealthAccess") private var hasRequestedHealthAccess = false
+    @State private var isRequestingHealthAccess = false
+    @State private var showingRangeEditor = false
     
     // Store these as computed properties to avoid recalculating
     var filteredEpisodes: [Episode] {
@@ -52,28 +52,44 @@ struct InsightsView: View {
                             value: currentAverages.map { String(format: "%.1f/5", $0.intensity) } ?? "—",
                             title: "Avg. intensity",
                             icon: "speedometer",
-                            tint: .orange
+                            tint: .accentColor
                         )
                         summaryTile(
                             value: "\(linkedFoodCount)",
                             title: "Foods linked",
                             icon: "fork.knife",
-                            tint: .green
+                            tint: .accentColor
                         )
                     }
                 }
 
-                Picker("Range", selection: $viewModel.selectedRange) {
-                    ForEach(InsightsRange.allCases) { range in
-                        Text(range.rawValue).tag(range)
+                HStack(spacing: 10) {
+                    Picker("Range", selection: $viewModel.selectedRange) {
+                        ForEach(viewModel.pinnedRanges) { range in
+                            Text(range.rawValue).tag(range)
+                        }
                     }
+                    .pickerStyle(.segmented)
+                    .padding(5)
+                    .background(
+                        Color(.secondarySystemGroupedBackground),
+                        in: RoundedRectangle(cornerRadius: 15)
+                    )
+
+                    Button {
+                        showingRangeEditor = true
+                    } label: {
+                        Image(systemName: "slider.horizontal.3")
+                            .font(.headline)
+                            .frame(width: 42, height: 42)
+                            .background(
+                                Color(.secondarySystemGroupedBackground),
+                                in: RoundedRectangle(cornerRadius: 13)
+                            )
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Edit insight time ranges")
                 }
-                .pickerStyle(.segmented)
-                .padding(5)
-                .background(
-                    Color(.secondarySystemGroupedBackground),
-                    in: RoundedRectangle(cornerRadius: 15)
-                )
                 
                 if filteredEpisodes.isEmpty {
                     ContentUnavailableView(
@@ -108,34 +124,12 @@ struct InsightsView: View {
                     // Worst single offender per symptom
                     WorstOffendersCardView(episodes: filteredEpisodes, meals: filteredMeals)
                         .frame(maxWidth: 520)
-                    
-                    // Sleep insights
-                    SleepInsightCardView(
-                        episodes: filteredEpisodes,
-                        range: viewModel.selectedRange
-                    )
-                        .frame(maxWidth: 520)
-                    
-                    // Heart rate variability insights
-                    HRVInsightCardView(
-                        episodes: filteredEpisodes,
-                        range: viewModel.selectedRange
-                    )
-                        .frame(maxWidth: 520)
-                    
-                    // Activity insights
-                    ActivityInsightCardView(
-                        episodes: filteredEpisodes,
-                        range: viewModel.selectedRange
-                    )
-                        .frame(maxWidth: 520)
-                    
-                    // Dietary insights
-                    DietaryInsightCardView(
-                        episodes: filteredEpisodes,
-                        range: viewModel.selectedRange
-                    )
-                        .frame(maxWidth: 520)
+                }
+
+                if hasRequestedHealthAccess {
+                    healthInsightCards
+                } else {
+                    connectHealthCard
                 }
             }
             .padding(.horizontal)
@@ -146,6 +140,87 @@ struct InsightsView: View {
         }
         .background(Color(.systemGroupedBackground))
         .navigationTitle("Insights")
+        .sheet(isPresented: $showingRangeEditor) {
+            InsightsRangeEditor(viewModel: viewModel)
+                .presentationDetents([.medium, .large])
+                .presentationDragIndicator(.visible)
+        }
+    }
+
+    @ViewBuilder
+    private var healthInsightCards: some View {
+        SleepInsightCardView(
+            episodes: filteredEpisodes,
+            range: viewModel.selectedRange
+        )
+        .frame(maxWidth: 520)
+
+        HRVInsightCardView(
+            episodes: filteredEpisodes,
+            range: viewModel.selectedRange
+        )
+        .frame(maxWidth: 520)
+
+        ActivityInsightCardView(
+            episodes: filteredEpisodes,
+            range: viewModel.selectedRange
+        )
+        .frame(maxWidth: 520)
+
+        DietaryInsightCardView(
+            episodes: filteredEpisodes,
+            range: viewModel.selectedRange
+        )
+        .frame(maxWidth: 520)
+    }
+
+    private var connectHealthCard: some View {
+        Button {
+            guard !isRequestingHealthAccess else { return }
+            isRequestingHealthAccess = true
+            Task {
+                await HealthKitService.shared.requestAuthorization()
+                hasRequestedHealthAccess = true
+                isRequestingHealthAccess = false
+            }
+        } label: {
+            HStack(spacing: 14) {
+                Image(systemName: "heart.text.square.fill")
+                    .font(.title2)
+                    .foregroundStyle(.pink)
+
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Connect to Apple Health")
+                        .font(.headline)
+                        .foregroundStyle(.primary)
+                    Text("See how sleep, activity, and nutrition relate to your symptoms.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.leading)
+                }
+
+                Spacer(minLength: 4)
+
+                if isRequestingHealthAccess {
+                    ProgressView()
+                } else {
+                    Image(systemName: "arrow.right")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(.secondary)
+                }
+            }
+
+            .padding()
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(
+                Color(.secondarySystemGroupedBackground),
+                in: RoundedRectangle(cornerRadius: 20)
+            )
+            .contentShape(RoundedRectangle(cornerRadius: 20))
+        }
+        .buttonStyle(.plain)
+        .disabled(isRequestingHealthAccess)
+        .frame(maxWidth: 520)
     }
 
     private var pageHeader: some View {
@@ -184,5 +259,53 @@ struct InsightsView: View {
             Color(.secondarySystemGroupedBackground),
             in: RoundedRectangle(cornerRadius: 16)
         )
+    }
+}
+
+private struct InsightsRangeEditor: View {
+    @Environment(\.dismiss) private var dismiss
+    @Bindable var viewModel: InsightsViewModel
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section {
+                    ForEach(InsightsRange.allCases) { range in
+                        let isPinned = viewModel.pinnedRanges.contains(range)
+
+                        Button {
+                            viewModel.togglePinned(range)
+                        } label: {
+                            HStack {
+                                Text(range.rawValue)
+                                    .foregroundStyle(.primary)
+                                Spacer()
+                                if isPinned {
+                                    Image(systemName: "checkmark")
+                                        .foregroundStyle(Color.accentColor)
+                                }
+                            }
+                            .contentShape(Rectangle())
+                        }
+                        .buttonStyle(.plain)
+                        .disabled(
+                            !isPinned
+                                && viewModel.pinnedRanges.count >= InsightsViewModel.maximumPinnedRanges
+                        )
+                    }
+                } footer: {
+                    Text("Pin 1 to 3 ranges to keep them available on Insights.")
+                }
+            }
+            .navigationTitle("Insight Time Ranges")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button("Done") {
+                        dismiss()
+                    }
+                }
+            }
+        }
     }
 }
